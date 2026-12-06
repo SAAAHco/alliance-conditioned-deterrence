@@ -1,0 +1,13 @@
+﻿forum,feature,allied_yes,allied_n,outside_yes,outside_n,fisher_p
+EU,names the actor,23,24,10,10,1.0
+EU,calls the act a violation or condemns it,20,24,10,10,0.2958
+EU,security frame,11,24,10,10,0.0049
+EU,terms of collective defence,3,24,1,10,1.0
+EU,bilateral frame,11,24,0,10,0.0135
+EU,legal frame,20,24,7,10,0.3943
+NATO,names the actor,0,2,7,10,0.1515
+NATO,calls the act a violation or condemns it,0,2,10,10,0.0152
+NATO,security frame,0,2,10,10,0.0152
+NATO,terms of collective defence,0,2,10,10,0.0152
+NATO,bilateral frame,2,2,1,10,0.0455
+NATO,legal frame,1,2,7,10,1.0

@@ -1,0 +1,162 @@
+﻿check,setting,feature,air_yes,air_n,sea_or_legal_yes,sea_or_legal_n,fisher_p
+amount of text,the passage alone,names the actor,1,7,6,17,0.6245
+amount of text,the passage alone,calls the act a violation or condemns it,1,7,6,17,0.6245
+amount of text,the passage alone,security frame,1,7,1,17,0.5072
+amount of text,the passage alone,terms of collective defence,0,7,0,17,1.0
+amount of text,the passage alone,legal frame,4,7,5,17,0.3564
+amount of text,the passage alone,bilateral frame,0,7,0,17,1.0
+amount of text,300 characters on each side,names the actor,5,7,14,17,0.608
+amount of text,300 characters on each side,calls the act a violation or condemns it,3,7,15,17,0.0381
+amount of text,300 characters on each side,security frame,5,7,4,17,0.0606
+amount of text,300 characters on each side,terms of collective defence,3,7,0,17,0.0173
+amount of text,300 characters on each side,legal frame,6,7,14,17,1.0
+amount of text,300 characters on each side,bilateral frame,1,7,4,17,1.0
+amount of text,600 characters on each side,names the actor,7,7,15,17,1.0
+amount of text,600 characters on each side,calls the act a violation or condemns it,4,7,16,17,0.0593
+amount of text,600 characters on each side,security frame,5,7,6,17,0.1819
+amount of text,600 characters on each side,terms of collective defence,3,7,0,17,0.0173
+amount of text,600 characters on each side,legal frame,6,7,14,17,1.0
+amount of text,600 characters on each side,bilateral frame,3,7,5,17,0.6466
+amount of text,"1,000 characters on each side (as coded)",names the actor,7,7,16,17,1.0
+amount of text,"1,000 characters on each side (as coded)",calls the act a violation or condemns it,4,7,16,17,0.0593
+amount of text,"1,000 characters on each side (as coded)",security frame,5,7,6,17,0.1819
+amount of text,"1,000 characters on each side (as coded)",terms of collective defence,3,7,0,17,0.0173
+amount of text,"1,000 characters on each side (as coded)",legal frame,6,7,14,17,1.0
+amount of text,"1,000 characters on each side (as coded)",bilateral frame,4,7,7,17,0.6591
+amount of text,"1,500 characters on each side",names the actor,7,7,17,17,1.0
+amount of text,"1,500 characters on each side",calls the act a violation or condemns it,4,7,16,17,0.0593
+amount of text,"1,500 characters on each side",security frame,5,7,7,17,0.3707
+amount of text,"1,500 characters on each side",terms of collective defence,3,7,0,17,0.0173
+amount of text,"1,500 characters on each side",legal frame,6,7,14,17,1.0
+amount of text,"1,500 characters on each side",bilateral frame,5,7,10,17,0.6687
+amount of text,"2,000 characters on each side",names the actor,7,7,17,17,1.0
+amount of text,"2,000 characters on each side",calls the act a violation or condemns it,4,7,16,17,0.0593
+amount of text,"2,000 characters on each side",security frame,5,7,9,17,0.6529
+amount of text,"2,000 characters on each side",terms of collective defence,3,7,0,17,0.0173
+amount of text,"2,000 characters on each side",legal frame,6,7,15,17,1.0
+amount of text,"2,000 characters on each side",bilateral frame,5,7,10,17,0.6687
+kind of source,"the responder's own documents only, 1,000 characters on each side",names the actor,6,6,15,16,1.0
+kind of source,"the responder's own documents only, 1,000 characters on each side",calls the act a violation or condemns it,3,6,15,16,0.0458
+kind of source,"the responder's own documents only, 1,000 characters on each side",security frame,5,6,6,16,0.1486
+kind of source,"the responder's own documents only, 1,000 characters on each side",terms of collective defence,3,6,0,16,0.013
+kind of source,"the responder's own documents only, 1,000 characters on each side",legal frame,5,6,14,16,1.0
+kind of source,"the responder's own documents only, 1,000 characters on each side",bilateral frame,3,6,7,16,1.0
+one term left out,violat\w*,names the actor,6,7,16,17,0.5072
+one term left out,violat\w*,calls the act a violation or condemns it,3,7,16,17,0.0145
+one term left out,breach\w*,names the actor,7,7,16,17,1.0
+one term left out,breach\w*,calls the act a violation or condemns it,4,7,16,17,0.0593
+one term left out,infring\w*,names the actor,7,7,16,17,1.0
+one term left out,infring\w*,calls the act a violation or condemns it,4,7,16,17,0.0593
+one term left out,incursions?,names the actor,7,7,16,17,1.0
+one term left out,incursions?,calls the act a violation or condemns it,4,7,16,17,0.0593
+one term left out,intrusions?|intrud\w*,names the actor,7,7,16,17,1.0
+one term left out,intrusions?|intrud\w*,calls the act a violation or condemns it,4,7,16,17,0.0593
+one term left out,illegal\w*,names the actor,7,7,16,17,1.0
+one term left out,illegal\w*,calls the act a violation or condemns it,4,7,15,17,0.1265
+one term left out,unlawful\w*,names the actor,7,7,16,17,1.0
+one term left out,unlawful\w*,calls the act a violation or condemns it,4,7,16,17,0.0593
+one term left out,unauthori[sz]ed,names the actor,7,7,16,17,1.0
+one term left out,unauthori[sz]ed,calls the act a violation or condemns it,4,7,16,17,0.0593
+one term left out,null and void,names the actor,7,7,16,17,1.0
+one term left out,null and void,calls the act a violation or condemns it,4,7,16,17,0.0593
+one term left out,"contrary to (?:[\w'-]+ ){0,4}law",names the actor,7,7,16,17,1.0
+one term left out,"contrary to (?:[\w'-]+ ){0,4}law",calls the act a violation or condemns it,4,7,16,17,0.0593
+one term left out,legally unfounded|no legal effects?|disregards? (?:of |for )?international law,names the actor,7,7,16,17,1.0
+one term left out,legally unfounded|no legal effects?|disregards? (?:of |for )?international law,calls the act a violation or condemns it,4,7,16,17,0.0593
+one term left out,attack\w*,names the actor,7,7,16,17,1.0
+one term left out,attack\w*,calls the act a violation or condemns it,4,7,16,17,0.0593
+one term left out,hybrid,names the actor,7,7,16,17,1.0
+one term left out,hybrid,calls the act a violation or condemns it,4,7,16,17,0.0593
+one term left out,sabotag\w*,names the actor,7,7,16,17,1.0
+one term left out,sabotag\w*,calls the act a violation or condemns it,4,7,16,17,0.0593
+one term left out,provocat\w*,names the actor,7,7,16,17,1.0
+one term left out,provocat\w*,calls the act a violation or condemns it,3,7,16,17,0.0145
+one term left out,aggressi\w*,names the actor,7,7,16,17,1.0
+one term left out,aggressi\w*,calls the act a violation or condemns it,4,7,16,17,0.0593
+one term left out,reckless\w*,names the actor,7,7,16,17,1.0
+one term left out,reckless\w*,calls the act a violation or condemns it,4,7,16,17,0.0593
+one term left out,unacceptable,names the actor,7,7,16,17,1.0
+one term left out,unacceptable,calls the act a violation or condemns it,4,7,16,17,0.0593
+one term left out,hostile acts?,names the actor,7,7,16,17,1.0
+one term left out,hostile acts?,calls the act a violation or condemns it,4,7,15,17,0.1265
+one term left out,escalatory|(?:serious|dangerous|deliberate|unprecedented|major|grave|significant) escalation,names the actor,7,7,16,17,1.0
+one term left out,escalatory|(?:serious|dangerous|deliberate|unprecedented|major|grave|significant) escalation,calls the act a violation or condemns it,4,7,16,17,0.0593
+one term left out,condemn\w*,names the actor,7,7,16,17,1.0
+one term left out,condemn\w*,calls the act a violation or condemns it,4,7,16,17,0.0593
+one term left out,deplor\w*,names the actor,7,7,16,17,1.0
+one term left out,deplor\w*,calls the act a violation or condemns it,4,7,16,17,0.0593
+one term left out,denounc\w*,names the actor,7,7,16,17,1.0
+one term left out,denounc\w*,calls the act a violation or condemns it,4,7,16,17,0.0593
+one term left out,reject\w*,names the actor,7,7,16,17,1.0
+one term left out,reject\w*,calls the act a violation or condemns it,4,7,16,17,0.0593
+one term left out,protest(?:s|ed|ing)?,names the actor,7,7,16,17,1.0
+one term left out,protest(?:s|ed|ing)?,calls the act a violation or condemns it,4,7,16,17,0.0593
+one term left out,summon\w*,names the actor,7,7,16,17,1.0
+one term left out,summon\w*,calls the act a violation or condemns it,4,7,16,17,0.0593
+one term left out,d[eé]marches?,names the actor,7,7,16,17,1.0
+one term left out,d[eé]marches?,calls the act a violation or condemns it,4,7,16,17,0.0593
+one term left out,both (?:sides|parties|countries|allies|nations|capitals|states|governments),bilateral frame,4,7,7,17,0.6591
+one term left out,the two (?:allies|sides|parties),bilateral frame,4,7,7,17,0.6591
+one term left out,the parties,bilateral frame,4,7,7,17,0.6591
+one term left out,their (?:differences|disagreements)|differences between,bilateral frame,4,7,7,17,0.6591
+one term left out,"(?:resolv|settl)\w* (?:[\w'-]+ ){0,3}(?:differences|disagreements?|disputes?|issues)",bilateral frame,4,7,6,17,0.3926
+one term left out,"(?:differences|disagreements?|disputes?) (?:[\w'-]+,? ){0,12}(?:dialogue|discussions?|coordination|negotiat\w*|court|peaceful\w*)",bilateral frame,4,7,7,17,0.6591
+one term left out,"peaceful (?:settlement|resolution) of (?:[\w'-]+ ){0,2}disputes",bilateral frame,4,7,6,17,0.3926
+one term left out,open issues?|outstanding issues?,bilateral frame,4,7,7,17,0.6591
+one term left out,"through (?:[\w'-]+ ){0,2}(?:dialogue|negotiations?)|(?:dialogue|negotiations?) (?:and negotiation )?in good faith",bilateral frame,4,7,6,17,0.3926
+one term left out,dialogue with (?:ACTOR),bilateral frame,2,7,7,17,0.6687
+one term left out,(?:contacts|talks|dialogue|discussions) between,bilateral frame,4,7,7,17,0.6591
+one term left out,mediat(?:e|es|ed|ing|ion|or|ors),bilateral frame,4,7,7,17,0.6591
+one term left out,de-?confliction|confidence[- ]building (?:measures|talks)|exploratory talks,bilateral frame,4,7,7,17,0.6591
+one term left out,international court of justice|adjudicat\w*|arbitrat\w*,bilateral frame,4,7,7,17,0.6591
+one term left out,international law,legal frame,6,7,14,17,1.0
+one term left out,law of the sea|unclos,legal frame,6,7,14,17,1.0
+one term left out,un charter|charter of the united nations|chicago convention|convention on international civil aviation|montreux convention|treaty of lausanne|lausanne treaty|paris (?:peace )?treat(?:y|ies)|helsinki final act,legal frame,6,7,14,17,1.0
+one term left out,sovereign\w*,legal frame,4,7,14,17,0.3068
+one term left out,territorial integrity,legal frame,6,7,14,17,1.0
+one term left out,jurisdictions?,legal frame,6,7,14,17,1.0
+one term left out,illegal\w*|unlawful\w*|unauthori[sz]ed|null and void,legal frame,6,7,14,17,1.0
+one term left out,legally unfounded|no legal effects?,legal frame,6,7,14,17,1.0
+one term left out,"(?:violat\w*|breach\w*|infring\w*) (?:[\w'-]+ ){0,6}(?:airspace|air space|waters|borders?|sovereignty|rights|territor\w+)",legal frame,6,7,14,17,1.0
+one term left out,(?:airspace|air space|border|sovereignty|territorial) (?:violations?|breach(?:es)?|infringements?),legal frame,6,7,14,17,1.0
+one term left out,freedom of (?:navigation|overflight)|rules of navigation,legal frame,6,7,14,17,1.0
+one term left out,threat\w*,security frame,4,7,6,17,0.3926
+one term left out,threat\w*,terms of collective defence,3,7,0,17,0.0173
+one term left out,danger\w*,security frame,5,7,6,17,0.1819
+one term left out,danger\w*,terms of collective defence,3,7,0,17,0.0173
+one term left out,(?:european|europe's|euro-atlantic|regional|collective|allied|alliance|transatlantic|our|baltic|maritime|common) security,security frame,5,7,6,17,0.1819
+one term left out,(?:european|europe's|euro-atlantic|regional|collective|allied|alliance|transatlantic|our|baltic|maritime|common) security,terms of collective defence,3,7,0,17,0.0173
+one term left out,"security (?:of|in) (?:[\w'-]+ ){0,3}(?:europe|union|alliance|nato|allies|region|baltic|mediterranean|member states)",security frame,5,7,6,17,0.1819
+one term left out,"security (?:of|in) (?:[\w'-]+ ){0,3}(?:europe|union|alliance|nato|allies|region|baltic|mediterranean|member states)",terms of collective defence,3,7,0,17,0.0173
+one term left out,stability|stable and secure|secure environment,security frame,4,7,3,17,0.1336
+one term left out,stability|stable and secure|secure environment,terms of collective defence,3,7,0,17,0.0173
+one term left out,destabili[sz]\w*,security frame,5,7,6,17,0.1819
+one term left out,destabili[sz]\w*,terms of collective defence,3,7,0,17,0.0173
+one term left out,"undermin\w* (?:[\w'-]+ ){0,5}(?:unity|cohesion|security)",security frame,5,7,6,17,0.1819
+one term left out,"undermin\w* (?:[\w'-]+ ){0,5}(?:unity|cohesion|security)",terms of collective defence,3,7,0,17,0.0173
+one term left out,hybrid,security frame,5,7,6,17,0.1819
+one term left out,hybrid,terms of collective defence,3,7,0,17,0.0173
+one term left out,(?<!de-)(?<!de)escalation|escalatory,security frame,5,7,6,17,0.1819
+one term left out,(?<!de-)(?<!de)escalation|escalatory,terms of collective defence,3,7,0,17,0.0173
+one term left out,(?:europe's|european|union's) (?:airspace|air space|borders?|territory),security frame,5,7,6,17,0.1819
+one term left out,(?:europe's|european|union's) (?:airspace|air space|borders?|territory),terms of collective defence,3,7,0,17,0.0173
+one term left out,article (?:4|5|four|five),security frame,5,7,6,17,0.1819
+one term left out,article (?:4|5|four|five),terms of collective defence,3,7,0,17,0.0173
+one term left out,deterr\w*,security frame,5,7,6,17,0.1819
+one term left out,deterr\w*,terms of collective defence,3,7,0,17,0.0173
+one term left out,collective defen[cs]e,security frame,5,7,6,17,0.1819
+one term left out,collective defen[cs]e,terms of collective defence,3,7,0,17,0.0173
+one term left out,"defen[cs]e of (?:[\w'-]+ ){0,4}(?:territory|allies|alliance|airspace)|defend (?:[\w'-]+ ){0,3}(?:inch|territory|allies|airspace)",security frame,5,7,6,17,0.1819
+one term left out,"defen[cs]e of (?:[\w'-]+ ){0,4}(?:territory|allies|alliance|airspace)|defend (?:[\w'-]+ ){0,3}(?:inch|territory|allies|airspace)",terms of collective defence,3,7,0,17,0.0173
+one term left out,(?:nato|allied|alliance) (?:airspace|air space|territory|soil),security frame,5,7,6,17,0.1819
+one term left out,(?:nato|allied|alliance) (?:airspace|air space|territory|soil),terms of collective defence,3,7,0,17,0.0173
+one term left out,"reinforcements?|reinforc\w* (?:[\w'-]+ ){0,6}(?:presence|posture|defen[cs]es?|flank|patrols?|vigilance|troops|forces|borders?|security|deterrence)",security frame,5,7,6,17,0.1819
+one term left out,"reinforcements?|reinforc\w* (?:[\w'-]+ ){0,6}(?:presence|posture|defen[cs]es?|flank|patrols?|vigilance|troops|forces|borders?|security|deterrence)",terms of collective defence,3,7,0,17,0.0173
+one term left out,sentry|enhanced vigilance,security frame,5,7,6,17,0.1819
+one term left out,sentry|enhanced vigilance,terms of collective defence,3,7,0,17,0.0173
+one term left out,indivisible,security frame,5,7,6,17,0.1819
+one term left out,indivisible,terms of collective defence,3,7,0,17,0.0173
+one term left out,external borders?,security frame,5,7,6,17,0.1819
+one term left out,external borders?,terms of collective defence,0,7,0,17,1.0
+one term left out,solidarity,security frame,5,7,6,17,0.1819
+one term left out,solidarity,terms of collective defence,3,7,0,17,0.0173

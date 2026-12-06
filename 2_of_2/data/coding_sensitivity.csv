@@ -1,0 +1,169 @@
+﻿check,setting,group,feature,allied_yes,allied_n,allied_share,outside_yes,outside_n,outside_share,difference_points,fisher_p
+amount of text,the passage alone,all statements about the act,names the actor,7,35,0.2,20,37,0.541,34.1,0.0036
+amount of text,the passage alone,all statements about the act,calls the act a violation or condemns it,11,35,0.314,25,37,0.676,36.2,0.0043
+amount of text,the passage alone,all statements about the act,security frame,2,35,0.057,16,37,0.432,37.5,0.0003
+amount of text,the passage alone,all statements about the act,terms of collective defence,0,35,0.0,6,37,0.162,16.2,0.0253
+amount of text,the passage alone,all statements about the act,legal frame,12,35,0.343,14,37,0.378,3.5,0.8094
+amount of text,the passage alone,all statements about the act,bilateral frame,3,35,0.086,0,37,0.0,-8.6,0.1097
+amount of text,the passage alone,EU and NATO bodies,names the actor,7,26,0.269,12,20,0.6,33.1,0.0355
+amount of text,the passage alone,EU and NATO bodies,calls the act a violation or condemns it,7,26,0.269,14,20,0.7,43.1,0.0067
+amount of text,the passage alone,EU and NATO bodies,security frame,2,26,0.077,12,20,0.6,52.3,0.0002
+amount of text,the passage alone,EU and NATO bodies,terms of collective defence,0,26,0.0,5,20,0.25,25.0,0.0113
+amount of text,the passage alone,EU and NATO bodies,legal frame,9,26,0.346,11,20,0.55,20.4,0.2329
+amount of text,the passage alone,EU and NATO bodies,bilateral frame,2,26,0.077,0,20,0.0,-7.7,0.4976
+amount of text,the passage alone,EU bodies,names the actor,7,24,0.292,8,10,0.8,50.8,0.0098
+amount of text,the passage alone,EU bodies,calls the act a violation or condemns it,7,24,0.292,9,10,0.9,60.8,0.002
+amount of text,the passage alone,EU bodies,security frame,2,24,0.083,6,10,0.6,51.7,0.0034
+amount of text,the passage alone,EU bodies,terms of collective defence,0,24,0.0,0,10,0.0,0.0,1.0
+amount of text,the passage alone,EU bodies,legal frame,9,24,0.375,7,10,0.7,32.5,0.1341
+amount of text,the passage alone,EU bodies,bilateral frame,0,24,0.0,0,10,0.0,0.0,1.0
+amount of text,the passage alone,NATO bodies,names the actor,0,2,0.0,4,10,0.4,40.0,0.5152
+amount of text,the passage alone,NATO bodies,calls the act a violation or condemns it,0,2,0.0,5,10,0.5,50.0,0.4697
+amount of text,the passage alone,NATO bodies,security frame,0,2,0.0,6,10,0.6,60.0,0.4545
+amount of text,the passage alone,NATO bodies,terms of collective defence,0,2,0.0,5,10,0.5,50.0,0.4697
+amount of text,the passage alone,NATO bodies,legal frame,0,2,0.0,4,10,0.4,40.0,0.5152
+amount of text,the passage alone,NATO bodies,bilateral frame,2,2,1.0,0,10,0.0,-100.0,0.0152
+amount of text,300 characters on each side,all statements about the act,names the actor,27,35,0.771,28,37,0.757,-1.4,1.0
+amount of text,300 characters on each side,all statements about the act,calls the act a violation or condemns it,26,35,0.743,31,37,0.838,9.5,0.3908
+amount of text,300 characters on each side,all statements about the act,security frame,11,35,0.314,26,37,0.703,38.9,0.002
+amount of text,300 characters on each side,all statements about the act,terms of collective defence,3,35,0.086,11,37,0.297,21.1,0.0358
+amount of text,300 characters on each side,all statements about the act,legal frame,26,35,0.743,25,37,0.676,-6.7,0.6088
+amount of text,300 characters on each side,all statements about the act,bilateral frame,9,35,0.257,1,37,0.027,-23.0,0.0059
+amount of text,300 characters on each side,EU and NATO bodies,names the actor,19,26,0.731,15,20,0.75,1.9,1.0
+amount of text,300 characters on each side,EU and NATO bodies,calls the act a violation or condemns it,18,26,0.692,18,20,0.9,20.8,0.1501
+amount of text,300 characters on each side,EU and NATO bodies,security frame,9,26,0.346,19,20,0.95,60.4,0.0
+amount of text,300 characters on each side,EU and NATO bodies,terms of collective defence,3,26,0.115,10,20,0.5,38.5,0.0073
+amount of text,300 characters on each side,EU and NATO bodies,legal frame,20,26,0.769,13,20,0.65,-11.9,0.5115
+amount of text,300 characters on each side,EU and NATO bodies,bilateral frame,7,26,0.269,1,20,0.05,-21.9,0.1129
+amount of text,300 characters on each side,EU bodies,names the actor,19,24,0.792,9,10,0.9,10.8,0.6445
+amount of text,300 characters on each side,EU bodies,calls the act a violation or condemns it,18,24,0.75,10,10,1.0,25.0,0.1478
+amount of text,300 characters on each side,EU bodies,security frame,9,24,0.375,9,10,0.9,52.5,0.0079
+amount of text,300 characters on each side,EU bodies,terms of collective defence,3,24,0.125,0,10,0.0,-12.5,0.5388
+amount of text,300 characters on each side,EU bodies,legal frame,20,24,0.833,7,10,0.7,-13.3,0.3943
+amount of text,300 characters on each side,EU bodies,bilateral frame,5,24,0.208,0,10,0.0,-20.8,0.2908
+amount of text,300 characters on each side,NATO bodies,names the actor,0,2,0.0,6,10,0.6,60.0,0.4545
+amount of text,300 characters on each side,NATO bodies,calls the act a violation or condemns it,0,2,0.0,8,10,0.8,80.0,0.0909
+amount of text,300 characters on each side,NATO bodies,security frame,0,2,0.0,10,10,1.0,100.0,0.0152
+amount of text,300 characters on each side,NATO bodies,terms of collective defence,0,2,0.0,10,10,1.0,100.0,0.0152
+amount of text,300 characters on each side,NATO bodies,legal frame,0,2,0.0,6,10,0.6,60.0,0.4545
+amount of text,300 characters on each side,NATO bodies,bilateral frame,2,2,1.0,1,10,0.1,-90.0,0.0455
+amount of text,600 characters on each side,all statements about the act,names the actor,31,35,0.886,32,37,0.865,-2.1,1.0
+amount of text,600 characters on each side,all statements about the act,calls the act a violation or condemns it,29,35,0.829,33,37,0.892,6.3,0.5091
+amount of text,600 characters on each side,all statements about the act,security frame,14,35,0.4,30,37,0.811,41.1,0.0006
+amount of text,600 characters on each side,all statements about the act,terms of collective defence,3,35,0.086,12,37,0.324,23.8,0.0191
+amount of text,600 characters on each side,all statements about the act,legal frame,28,35,0.8,28,37,0.757,-4.3,0.7793
+amount of text,600 characters on each side,all statements about the act,bilateral frame,12,35,0.343,1,37,0.027,-31.6,0.0005
+amount of text,600 characters on each side,EU and NATO bodies,names the actor,22,26,0.846,17,20,0.85,0.4,1.0
+amount of text,600 characters on each side,EU and NATO bodies,calls the act a violation or condemns it,20,26,0.769,20,20,1.0,23.1,0.0287
+amount of text,600 characters on each side,EU and NATO bodies,security frame,11,26,0.423,20,20,1.0,57.7,0.0
+amount of text,600 characters on each side,EU and NATO bodies,terms of collective defence,3,26,0.115,11,20,0.55,43.5,0.0029
+amount of text,600 characters on each side,EU and NATO bodies,legal frame,20,26,0.769,14,20,0.7,-6.9,0.7379
+amount of text,600 characters on each side,EU and NATO bodies,bilateral frame,10,26,0.385,1,20,0.05,-33.5,0.013
+amount of text,600 characters on each side,EU bodies,names the actor,22,24,0.917,10,10,1.0,8.3,1.0
+amount of text,600 characters on each side,EU bodies,calls the act a violation or condemns it,20,24,0.833,10,10,1.0,16.7,0.2958
+amount of text,600 characters on each side,EU bodies,security frame,11,24,0.458,10,10,1.0,54.2,0.0049
+amount of text,600 characters on each side,EU bodies,terms of collective defence,3,24,0.125,1,10,0.1,-2.5,1.0
+amount of text,600 characters on each side,EU bodies,legal frame,20,24,0.833,7,10,0.7,-13.3,0.3943
+amount of text,600 characters on each side,EU bodies,bilateral frame,8,24,0.333,0,10,0.0,-33.3,0.072
+amount of text,600 characters on each side,NATO bodies,names the actor,0,2,0.0,7,10,0.7,70.0,0.1515
+amount of text,600 characters on each side,NATO bodies,calls the act a violation or condemns it,0,2,0.0,10,10,1.0,100.0,0.0152
+amount of text,600 characters on each side,NATO bodies,security frame,0,2,0.0,10,10,1.0,100.0,0.0152
+amount of text,600 characters on each side,NATO bodies,terms of collective defence,0,2,0.0,10,10,1.0,100.0,0.0152
+amount of text,600 characters on each side,NATO bodies,legal frame,0,2,0.0,7,10,0.7,70.0,0.1515
+amount of text,600 characters on each side,NATO bodies,bilateral frame,2,2,1.0,1,10,0.1,-90.0,0.0455
+amount of text,"1,000 characters on each side (as coded)",all statements about the act,names the actor,32,35,0.914,33,37,0.892,-2.2,1.0
+amount of text,"1,000 characters on each side (as coded)",all statements about the act,calls the act a violation or condemns it,29,35,0.829,34,37,0.919,9.0,0.3012
+amount of text,"1,000 characters on each side (as coded)",all statements about the act,security frame,14,35,0.4,30,37,0.811,41.1,0.0006
+amount of text,"1,000 characters on each side (as coded)",all statements about the act,terms of collective defence,3,35,0.086,14,37,0.378,29.2,0.0049
+amount of text,"1,000 characters on each side (as coded)",all statements about the act,legal frame,29,35,0.829,28,37,0.757,-7.2,0.5656
+amount of text,"1,000 characters on each side (as coded)",all statements about the act,bilateral frame,16,35,0.457,1,37,0.027,-43.0,0.0
+amount of text,"1,000 characters on each side (as coded)",EU and NATO bodies,names the actor,23,26,0.885,17,20,0.85,-3.5,1.0
+amount of text,"1,000 characters on each side (as coded)",EU and NATO bodies,calls the act a violation or condemns it,20,26,0.769,20,20,1.0,23.1,0.0287
+amount of text,"1,000 characters on each side (as coded)",EU and NATO bodies,security frame,11,26,0.423,20,20,1.0,57.7,0.0
+amount of text,"1,000 characters on each side (as coded)",EU and NATO bodies,terms of collective defence,3,26,0.115,11,20,0.55,43.5,0.0029
+amount of text,"1,000 characters on each side (as coded)",EU and NATO bodies,legal frame,21,26,0.808,14,20,0.7,-10.8,0.4935
+amount of text,"1,000 characters on each side (as coded)",EU and NATO bodies,bilateral frame,13,26,0.5,1,20,0.05,-45.0,0.0011
+amount of text,"1,000 characters on each side (as coded)",EU bodies,names the actor,23,24,0.958,10,10,1.0,4.2,1.0
+amount of text,"1,000 characters on each side (as coded)",EU bodies,calls the act a violation or condemns it,20,24,0.833,10,10,1.0,16.7,0.2958
+amount of text,"1,000 characters on each side (as coded)",EU bodies,security frame,11,24,0.458,10,10,1.0,54.2,0.0049
+amount of text,"1,000 characters on each side (as coded)",EU bodies,terms of collective defence,3,24,0.125,1,10,0.1,-2.5,1.0
+amount of text,"1,000 characters on each side (as coded)",EU bodies,legal frame,20,24,0.833,7,10,0.7,-13.3,0.3943
+amount of text,"1,000 characters on each side (as coded)",EU bodies,bilateral frame,11,24,0.458,0,10,0.0,-45.8,0.0135
+amount of text,"1,000 characters on each side (as coded)",NATO bodies,names the actor,0,2,0.0,7,10,0.7,70.0,0.1515
+amount of text,"1,000 characters on each side (as coded)",NATO bodies,calls the act a violation or condemns it,0,2,0.0,10,10,1.0,100.0,0.0152
+amount of text,"1,000 characters on each side (as coded)",NATO bodies,security frame,0,2,0.0,10,10,1.0,100.0,0.0152
+amount of text,"1,000 characters on each side (as coded)",NATO bodies,terms of collective defence,0,2,0.0,10,10,1.0,100.0,0.0152
+amount of text,"1,000 characters on each side (as coded)",NATO bodies,legal frame,1,2,0.5,7,10,0.7,20.0,1.0
+amount of text,"1,000 characters on each side (as coded)",NATO bodies,bilateral frame,2,2,1.0,1,10,0.1,-90.0,0.0455
+amount of text,"1,500 characters on each side",all statements about the act,names the actor,34,35,0.971,33,37,0.892,-7.9,0.358
+amount of text,"1,500 characters on each side",all statements about the act,calls the act a violation or condemns it,30,35,0.857,35,37,0.946,8.9,0.2543
+amount of text,"1,500 characters on each side",all statements about the act,security frame,17,35,0.486,30,37,0.811,32.5,0.006
+amount of text,"1,500 characters on each side",all statements about the act,terms of collective defence,3,35,0.086,18,37,0.486,40.0,0.0002
+amount of text,"1,500 characters on each side",all statements about the act,legal frame,29,35,0.829,28,37,0.757,-7.2,0.5656
+amount of text,"1,500 characters on each side",all statements about the act,bilateral frame,21,35,0.6,1,37,0.027,-57.3,0.0
+amount of text,"1,500 characters on each side",EU and NATO bodies,names the actor,25,26,0.962,17,20,0.85,-11.2,0.3029
+amount of text,"1,500 characters on each side",EU and NATO bodies,calls the act a violation or condemns it,21,26,0.808,20,20,1.0,19.2,0.0593
+amount of text,"1,500 characters on each side",EU and NATO bodies,security frame,12,26,0.462,20,20,1.0,53.8,0.0
+amount of text,"1,500 characters on each side",EU and NATO bodies,terms of collective defence,3,26,0.115,13,20,0.65,53.5,0.0004
+amount of text,"1,500 characters on each side",EU and NATO bodies,legal frame,21,26,0.808,14,20,0.7,-10.8,0.4935
+amount of text,"1,500 characters on each side",EU and NATO bodies,bilateral frame,17,26,0.654,1,20,0.05,-60.4,0.0
+amount of text,"1,500 characters on each side",EU bodies,names the actor,24,24,1.0,10,10,1.0,0.0,1.0
+amount of text,"1,500 characters on each side",EU bodies,calls the act a violation or condemns it,20,24,0.833,10,10,1.0,16.7,0.2958
+amount of text,"1,500 characters on each side",EU bodies,security frame,12,24,0.5,10,10,1.0,50.0,0.0058
+amount of text,"1,500 characters on each side",EU bodies,terms of collective defence,3,24,0.125,3,10,0.3,17.5,0.3284
+amount of text,"1,500 characters on each side",EU bodies,legal frame,20,24,0.833,7,10,0.7,-13.3,0.3943
+amount of text,"1,500 characters on each side",EU bodies,bilateral frame,15,24,0.625,0,10,0.0,-62.5,0.0007
+amount of text,"1,500 characters on each side",NATO bodies,names the actor,1,2,0.5,7,10,0.7,20.0,1.0
+amount of text,"1,500 characters on each side",NATO bodies,calls the act a violation or condemns it,1,2,0.5,10,10,1.0,50.0,0.1667
+amount of text,"1,500 characters on each side",NATO bodies,security frame,0,2,0.0,10,10,1.0,100.0,0.0152
+amount of text,"1,500 characters on each side",NATO bodies,terms of collective defence,0,2,0.0,10,10,1.0,100.0,0.0152
+amount of text,"1,500 characters on each side",NATO bodies,legal frame,1,2,0.5,7,10,0.7,20.0,1.0
+amount of text,"1,500 characters on each side",NATO bodies,bilateral frame,2,2,1.0,1,10,0.1,-90.0,0.0455
+amount of text,"2,000 characters on each side",all statements about the act,names the actor,34,35,0.971,33,37,0.892,-7.9,0.358
+amount of text,"2,000 characters on each side",all statements about the act,calls the act a violation or condemns it,30,35,0.857,35,37,0.946,8.9,0.2543
+amount of text,"2,000 characters on each side",all statements about the act,security frame,20,35,0.571,32,37,0.865,29.4,0.008
+amount of text,"2,000 characters on each side",all statements about the act,terms of collective defence,3,35,0.086,20,37,0.541,45.5,0.0
+amount of text,"2,000 characters on each side",all statements about the act,legal frame,31,35,0.886,28,37,0.757,-12.9,0.2224
+amount of text,"2,000 characters on each side",all statements about the act,bilateral frame,21,35,0.6,1,37,0.027,-57.3,0.0
+amount of text,"2,000 characters on each side",EU and NATO bodies,names the actor,25,26,0.962,17,20,0.85,-11.2,0.3029
+amount of text,"2,000 characters on each side",EU and NATO bodies,calls the act a violation or condemns it,21,26,0.808,20,20,1.0,19.2,0.0593
+amount of text,"2,000 characters on each side",EU and NATO bodies,security frame,15,26,0.577,20,20,1.0,42.3,0.001
+amount of text,"2,000 characters on each side",EU and NATO bodies,terms of collective defence,3,26,0.115,13,20,0.65,53.5,0.0004
+amount of text,"2,000 characters on each side",EU and NATO bodies,legal frame,22,26,0.846,14,20,0.7,-14.6,0.2922
+amount of text,"2,000 characters on each side",EU and NATO bodies,bilateral frame,17,26,0.654,1,20,0.05,-60.4,0.0
+amount of text,"2,000 characters on each side",EU bodies,names the actor,24,24,1.0,10,10,1.0,0.0,1.0
+amount of text,"2,000 characters on each side",EU bodies,calls the act a violation or condemns it,20,24,0.833,10,10,1.0,16.7,0.2958
+amount of text,"2,000 characters on each side",EU bodies,security frame,14,24,0.583,10,10,1.0,41.7,0.0169
+amount of text,"2,000 characters on each side",EU bodies,terms of collective defence,3,24,0.125,3,10,0.3,17.5,0.3284
+amount of text,"2,000 characters on each side",EU bodies,legal frame,21,24,0.875,7,10,0.7,-17.5,0.3284
+amount of text,"2,000 characters on each side",EU bodies,bilateral frame,15,24,0.625,0,10,0.0,-62.5,0.0007
+amount of text,"2,000 characters on each side",NATO bodies,names the actor,1,2,0.5,7,10,0.7,20.0,1.0
+amount of text,"2,000 characters on each side",NATO bodies,calls the act a violation or condemns it,1,2,0.5,10,10,1.0,50.0,0.1667
+amount of text,"2,000 characters on each side",NATO bodies,security frame,1,2,0.5,10,10,1.0,50.0,0.1667
+amount of text,"2,000 characters on each side",NATO bodies,terms of collective defence,0,2,0.0,10,10,1.0,100.0,0.0152
+amount of text,"2,000 characters on each side",NATO bodies,legal frame,1,2,0.5,7,10,0.7,20.0,1.0
+amount of text,"2,000 characters on each side",NATO bodies,bilateral frame,2,2,1.0,1,10,0.1,-90.0,0.0455
+kind of source,"the responder's own documents only, 1,000 characters on each side",all statements about the act,names the actor,24,26,0.923,19,21,0.905,-1.8,1.0
+kind of source,"the responder's own documents only, 1,000 characters on each side",all statements about the act,calls the act a violation or condemns it,21,26,0.808,19,21,0.905,9.7,0.4364
+kind of source,"the responder's own documents only, 1,000 characters on each side",all statements about the act,security frame,13,26,0.5,18,21,0.857,35.7,0.014
+kind of source,"the responder's own documents only, 1,000 characters on each side",all statements about the act,terms of collective defence,3,26,0.115,10,21,0.476,36.1,0.0089
+kind of source,"the responder's own documents only, 1,000 characters on each side",all statements about the act,legal frame,22,26,0.846,16,21,0.762,-8.4,0.4864
+kind of source,"the responder's own documents only, 1,000 characters on each side",all statements about the act,bilateral frame,11,26,0.423,1,21,0.048,-37.5,0.0057
+kind of source,"the responder's own documents only, 1,000 characters on each side",EU and NATO bodies,names the actor,21,23,0.913,13,15,0.867,-4.6,1.0
+kind of source,"the responder's own documents only, 1,000 characters on each side",EU and NATO bodies,calls the act a violation or condemns it,18,23,0.783,15,15,1.0,21.7,0.1356
+kind of source,"the responder's own documents only, 1,000 characters on each side",EU and NATO bodies,security frame,11,23,0.478,15,15,1.0,52.2,0.0008
+kind of source,"the responder's own documents only, 1,000 characters on each side",EU and NATO bodies,terms of collective defence,3,23,0.13,8,15,0.533,40.3,0.0117
+kind of source,"the responder's own documents only, 1,000 characters on each side",EU and NATO bodies,legal frame,19,23,0.826,11,15,0.733,-9.3,0.6869
+kind of source,"the responder's own documents only, 1,000 characters on each side",EU and NATO bodies,bilateral frame,11,23,0.478,1,15,0.067,-41.1,0.0116
+kind of source,"the responder's own documents only, 1,000 characters on each side",EU bodies,names the actor,21,22,0.955,7,7,1.0,4.5,1.0
+kind of source,"the responder's own documents only, 1,000 characters on each side",EU bodies,calls the act a violation or condemns it,18,22,0.818,7,7,1.0,18.2,0.5461
+kind of source,"the responder's own documents only, 1,000 characters on each side",EU bodies,security frame,11,22,0.5,7,7,1.0,50.0,0.0259
+kind of source,"the responder's own documents only, 1,000 characters on each side",EU bodies,terms of collective defence,3,22,0.136,0,7,0.0,-13.6,0.5575
+kind of source,"the responder's own documents only, 1,000 characters on each side",EU bodies,legal frame,19,22,0.864,5,7,0.714,-15.0,0.5688
+kind of source,"the responder's own documents only, 1,000 characters on each side",EU bodies,bilateral frame,10,22,0.455,0,7,0.0,-45.5,0.0625
+kind of source,"the responder's own documents only, 1,000 characters on each side",NATO bodies,names the actor,0,1,0.0,6,8,0.75,75.0,0.3333
+kind of source,"the responder's own documents only, 1,000 characters on each side",NATO bodies,calls the act a violation or condemns it,0,1,0.0,8,8,1.0,100.0,0.1111
+kind of source,"the responder's own documents only, 1,000 characters on each side",NATO bodies,security frame,0,1,0.0,8,8,1.0,100.0,0.1111
+kind of source,"the responder's own documents only, 1,000 characters on each side",NATO bodies,terms of collective defence,0,1,0.0,8,8,1.0,100.0,0.1111
+kind of source,"the responder's own documents only, 1,000 characters on each side",NATO bodies,legal frame,0,1,0.0,6,8,0.75,75.0,0.3333
+kind of source,"the responder's own documents only, 1,000 characters on each side",NATO bodies,bilateral frame,1,1,1.0,1,8,0.125,-87.5,0.2222

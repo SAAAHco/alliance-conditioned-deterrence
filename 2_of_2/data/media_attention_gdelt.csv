@@ -1,0 +1,8 @@
+﻿incident_id,scope,first_day,last_day,window_days,articles,articles_days_0_to_2,days_with_coverage,last_day_with_coverage,query
+T01,all English-language sources,2022-04-27,2022-05-27,31,712,74,29,30,(greece OR greek) (turkey OR turkish) (airspace OR overflights) sourcelang:english
+R01,all English-language sources,2025-09-19,2025-10-19,31,3824,1004,31,30,(estonia OR estonian) (russia OR russian) (airspace OR jets) sourcelang:english
+R04,all English-language sources,2025-09-10,2025-10-10,31,6657,1948,31,30,(poland OR polish) (russia OR russian) drones airspace sourcelang:english
+R07,all English-language sources,2024-12-25,2025-01-24,31,770,297,31,30,(finland OR estonia) cable (tanker OR sabotage) sourcelang:english
+T13,all English-language sources,2026-10-20,2026-11-19,31,34,26,6,5,(greece OR cyprus) (turkey OR turkish) libya memorandum sourcelang:english
+T06,all English-language sources,2024-07-22,2024-08-21,31,13,5,9,28,(greece OR cyprus) (turkey OR turkish) (kasos OR interconnector) sourcelang:english
+R02,all English-language sources,2025-10-23,2025-11-22,31,383,150,29,30,(lithuania OR lithuanian) (russia OR russian) airspace sourcelang:english

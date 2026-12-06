@@ -1,0 +1,628 @@
+﻿outcome,cases,with_outcome,condition,cases_with_condition,sufficiency_consistency,coverage
+nato_council_text,31,4,OUTSIDER,17,0.24,1.0
+nato_council_text,31,4,not OUTSIDER,14,0.0,0.0
+nato_council_text,31,4,ASKED,9,0.22,0.5
+nato_council_text,31,4,not ASKED,22,0.09,0.5
+nato_council_text,31,4,ASKED_NATO,4,0.5,0.5
+nato_council_text,31,4,not ASKED_NATO,27,0.07,0.5
+nato_council_text,31,4,ASKED_EU,5,0.0,0.0
+nato_council_text,31,4,not ASKED_EU,26,0.15,1.0
+nato_council_text,31,4,CLEAR,14,0.29,1.0
+nato_council_text,31,4,not CLEAR,17,0.0,0.0
+nato_council_text,31,4,CERTAIN,27,0.15,1.0
+nato_council_text,31,4,not CERTAIN,4,0.0,0.0
+nato_council_text,31,4,OVERLAND,11,0.27,0.75
+nato_council_text,31,4,not OVERLAND,20,0.05,0.25
+nato_council_text,31,4,HARM,6,0.17,0.25
+nato_council_text,31,4,not HARM,25,0.12,0.75
+nato_council_text,31,4,MARITIME,14,0.0,0.0
+nato_council_text,31,4,not MARITIME,17,0.24,1.0
+nato_council_text,31,4,OUTSIDER and ASKED,5,0.4,0.5
+nato_council_text,31,4,OUTSIDER and not ASKED,12,0.17,0.5
+nato_council_text,31,4,OUTSIDER and ASKED_NATO,4,0.5,0.5
+nato_council_text,31,4,OUTSIDER and not ASKED_NATO,13,0.15,0.5
+nato_council_text,31,4,OUTSIDER and not ASKED_EU,16,0.25,1.0
+nato_council_text,31,4,OUTSIDER and CLEAR,11,0.36,1.0
+nato_council_text,31,4,OUTSIDER and not CLEAR,6,0.0,0.0
+nato_council_text,31,4,OUTSIDER and CERTAIN,13,0.31,1.0
+nato_council_text,31,4,OUTSIDER and not CERTAIN,4,0.0,0.0
+nato_council_text,31,4,OUTSIDER and OVERLAND,8,0.38,0.75
+nato_council_text,31,4,OUTSIDER and not OVERLAND,9,0.11,0.25
+nato_council_text,31,4,OUTSIDER and HARM,6,0.17,0.25
+nato_council_text,31,4,OUTSIDER and not HARM,11,0.27,0.75
+nato_council_text,31,4,OUTSIDER and MARITIME,6,0.0,0.0
+nato_council_text,31,4,OUTSIDER and not MARITIME,11,0.36,1.0
+nato_council_text,31,4,not OUTSIDER and ASKED,4,0.0,0.0
+nato_council_text,31,4,not OUTSIDER and not ASKED,10,0.0,0.0
+nato_council_text,31,4,not OUTSIDER and not ASKED_NATO,14,0.0,0.0
+nato_council_text,31,4,not OUTSIDER and ASKED_EU,4,0.0,0.0
+nato_council_text,31,4,not OUTSIDER and not ASKED_EU,10,0.0,0.0
+nato_council_text,31,4,not OUTSIDER and CLEAR,3,0.0,0.0
+nato_council_text,31,4,not OUTSIDER and not CLEAR,11,0.0,0.0
+nato_council_text,31,4,not OUTSIDER and CERTAIN,14,0.0,0.0
+nato_council_text,31,4,not OUTSIDER and OVERLAND,3,0.0,0.0
+nato_council_text,31,4,not OUTSIDER and not OVERLAND,11,0.0,0.0
+nato_council_text,31,4,not OUTSIDER and not HARM,14,0.0,0.0
+nato_council_text,31,4,not OUTSIDER and MARITIME,8,0.0,0.0
+nato_council_text,31,4,not OUTSIDER and not MARITIME,6,0.0,0.0
+nato_council_text,31,4,ASKED and ASKED_NATO,4,0.5,0.5
+nato_council_text,31,4,ASKED and not ASKED_NATO,5,0.0,0.0
+nato_council_text,31,4,ASKED and ASKED_EU,5,0.0,0.0
+nato_council_text,31,4,ASKED and not ASKED_EU,4,0.5,0.5
+nato_council_text,31,4,ASKED and CLEAR,4,0.5,0.5
+nato_council_text,31,4,ASKED and not CLEAR,5,0.0,0.0
+nato_council_text,31,4,ASKED and CERTAIN,7,0.29,0.5
+nato_council_text,31,4,ASKED and OVERLAND,3,0.33,0.25
+nato_council_text,31,4,ASKED and not OVERLAND,6,0.17,0.25
+nato_council_text,31,4,ASKED and HARM,4,0.25,0.25
+nato_council_text,31,4,ASKED and not HARM,5,0.2,0.25
+nato_council_text,31,4,ASKED and MARITIME,5,0.0,0.0
+nato_council_text,31,4,ASKED and not MARITIME,4,0.5,0.5
+nato_council_text,31,4,not ASKED and not ASKED_NATO,22,0.09,0.5
+nato_council_text,31,4,not ASKED and not ASKED_EU,22,0.09,0.5
+nato_council_text,31,4,not ASKED and CLEAR,10,0.2,0.5
+nato_council_text,31,4,not ASKED and not CLEAR,12,0.0,0.0
+nato_council_text,31,4,not ASKED and CERTAIN,20,0.1,0.5
+nato_council_text,31,4,not ASKED and OVERLAND,8,0.25,0.5
+nato_council_text,31,4,not ASKED and not OVERLAND,14,0.0,0.0
+nato_council_text,31,4,not ASKED and not HARM,20,0.1,0.5
+nato_council_text,31,4,not ASKED and MARITIME,9,0.0,0.0
+nato_council_text,31,4,not ASKED and not MARITIME,13,0.15,0.5
+nato_council_text,31,4,ASKED_NATO and not ASKED_EU,4,0.5,0.5
+nato_council_text,31,4,ASKED_NATO and CLEAR,3,0.67,0.5
+nato_council_text,31,4,ASKED_NATO and CERTAIN,3,0.67,0.5
+nato_council_text,31,4,ASKED_NATO and HARM,3,0.33,0.25
+nato_council_text,31,4,ASKED_NATO and not MARITIME,3,0.67,0.5
+nato_council_text,31,4,not ASKED_NATO and ASKED_EU,5,0.0,0.0
+nato_council_text,31,4,not ASKED_NATO and not ASKED_EU,22,0.09,0.5
+nato_council_text,31,4,not ASKED_NATO and CLEAR,11,0.18,0.5
+nato_council_text,31,4,not ASKED_NATO and not CLEAR,16,0.0,0.0
+nato_council_text,31,4,not ASKED_NATO and CERTAIN,24,0.08,0.5
+nato_council_text,31,4,not ASKED_NATO and not CERTAIN,3,0.0,0.0
+nato_council_text,31,4,not ASKED_NATO and OVERLAND,9,0.22,0.5
+nato_council_text,31,4,not ASKED_NATO and not OVERLAND,18,0.0,0.0
+nato_council_text,31,4,not ASKED_NATO and HARM,3,0.0,0.0
+nato_council_text,31,4,not ASKED_NATO and not HARM,24,0.08,0.5
+nato_council_text,31,4,not ASKED_NATO and MARITIME,13,0.0,0.0
+nato_council_text,31,4,not ASKED_NATO and not MARITIME,14,0.14,0.5
+nato_council_text,31,4,ASKED_EU and not CLEAR,4,0.0,0.0
+nato_council_text,31,4,ASKED_EU and CERTAIN,4,0.0,0.0
+nato_council_text,31,4,ASKED_EU and not OVERLAND,4,0.0,0.0
+nato_council_text,31,4,ASKED_EU and not HARM,4,0.0,0.0
+nato_council_text,31,4,ASKED_EU and MARITIME,4,0.0,0.0
+nato_council_text,31,4,not ASKED_EU and CLEAR,13,0.31,1.0
+nato_council_text,31,4,not ASKED_EU and not CLEAR,13,0.0,0.0
+nato_council_text,31,4,not ASKED_EU and CERTAIN,23,0.17,1.0
+nato_council_text,31,4,not ASKED_EU and not CERTAIN,3,0.0,0.0
+nato_council_text,31,4,not ASKED_EU and OVERLAND,10,0.3,0.75
+nato_council_text,31,4,not ASKED_EU and not OVERLAND,16,0.06,0.25
+nato_council_text,31,4,not ASKED_EU and HARM,5,0.2,0.25
+nato_council_text,31,4,not ASKED_EU and not HARM,21,0.14,0.75
+nato_council_text,31,4,not ASKED_EU and MARITIME,10,0.0,0.0
+nato_council_text,31,4,not ASKED_EU and not MARITIME,16,0.25,1.0
+nato_council_text,31,4,CLEAR and CERTAIN,11,0.36,1.0
+nato_council_text,31,4,CLEAR and not CERTAIN,3,0.0,0.0
+nato_council_text,31,4,CLEAR and OVERLAND,11,0.27,0.75
+nato_council_text,31,4,CLEAR and not OVERLAND,3,0.33,0.25
+nato_council_text,31,4,CLEAR and HARM,5,0.2,0.25
+nato_council_text,31,4,CLEAR and not HARM,9,0.33,0.75
+nato_council_text,31,4,CLEAR and not MARITIME,13,0.31,1.0
+nato_council_text,31,4,not CLEAR and CERTAIN,16,0.0,0.0
+nato_council_text,31,4,not CLEAR and not OVERLAND,17,0.0,0.0
+nato_council_text,31,4,not CLEAR and not HARM,16,0.0,0.0
+nato_council_text,31,4,not CLEAR and MARITIME,13,0.0,0.0
+nato_council_text,31,4,not CLEAR and not MARITIME,4,0.0,0.0
+nato_council_text,31,4,CERTAIN and OVERLAND,8,0.38,0.75
+nato_council_text,31,4,CERTAIN and not OVERLAND,19,0.05,0.25
+nato_council_text,31,4,CERTAIN and HARM,3,0.33,0.25
+nato_council_text,31,4,CERTAIN and not HARM,24,0.12,0.75
+nato_council_text,31,4,CERTAIN and MARITIME,13,0.0,0.0
+nato_council_text,31,4,CERTAIN and not MARITIME,14,0.29,1.0
+nato_council_text,31,4,not CERTAIN and OVERLAND,3,0.0,0.0
+nato_council_text,31,4,not CERTAIN and HARM,3,0.0,0.0
+nato_council_text,31,4,not CERTAIN and not MARITIME,3,0.0,0.0
+nato_council_text,31,4,OVERLAND and HARM,4,0.25,0.25
+nato_council_text,31,4,OVERLAND and not HARM,7,0.29,0.5
+nato_council_text,31,4,OVERLAND and not MARITIME,11,0.27,0.75
+nato_council_text,31,4,not OVERLAND and not HARM,18,0.06,0.25
+nato_council_text,31,4,not OVERLAND and MARITIME,14,0.0,0.0
+nato_council_text,31,4,not OVERLAND and not MARITIME,6,0.17,0.25
+nato_council_text,31,4,HARM and not MARITIME,4,0.25,0.25
+nato_council_text,31,4,not HARM and MARITIME,12,0.0,0.0
+nato_council_text,31,4,not HARM and not MARITIME,13,0.23,0.75
+nato_names_and_condemns,31,5,OUTSIDER,17,0.29,1.0
+nato_names_and_condemns,31,5,not OUTSIDER,14,0.0,0.0
+nato_names_and_condemns,31,5,ASKED,9,0.33,0.6
+nato_names_and_condemns,31,5,not ASKED,22,0.09,0.4
+nato_names_and_condemns,31,5,ASKED_NATO,4,0.75,0.6
+nato_names_and_condemns,31,5,not ASKED_NATO,27,0.07,0.4
+nato_names_and_condemns,31,5,ASKED_EU,5,0.0,0.0
+nato_names_and_condemns,31,5,not ASKED_EU,26,0.19,1.0
+nato_names_and_condemns,31,5,CLEAR,14,0.36,1.0
+nato_names_and_condemns,31,5,not CLEAR,17,0.0,0.0
+nato_names_and_condemns,31,5,CERTAIN,27,0.19,1.0
+nato_names_and_condemns,31,5,not CERTAIN,4,0.0,0.0
+nato_names_and_condemns,31,5,OVERLAND,11,0.36,0.8
+nato_names_and_condemns,31,5,not OVERLAND,20,0.05,0.2
+nato_names_and_condemns,31,5,HARM,6,0.33,0.4
+nato_names_and_condemns,31,5,not HARM,25,0.12,0.6
+nato_names_and_condemns,31,5,MARITIME,14,0.0,0.0
+nato_names_and_condemns,31,5,not MARITIME,17,0.29,1.0
+nato_names_and_condemns,31,5,OUTSIDER and ASKED,5,0.6,0.6
+nato_names_and_condemns,31,5,OUTSIDER and not ASKED,12,0.17,0.4
+nato_names_and_condemns,31,5,OUTSIDER and ASKED_NATO,4,0.75,0.6
+nato_names_and_condemns,31,5,OUTSIDER and not ASKED_NATO,13,0.15,0.4
+nato_names_and_condemns,31,5,OUTSIDER and not ASKED_EU,16,0.31,1.0
+nato_names_and_condemns,31,5,OUTSIDER and CLEAR,11,0.45,1.0
+nato_names_and_condemns,31,5,OUTSIDER and not CLEAR,6,0.0,0.0
+nato_names_and_condemns,31,5,OUTSIDER and CERTAIN,13,0.38,1.0
+nato_names_and_condemns,31,5,OUTSIDER and not CERTAIN,4,0.0,0.0
+nato_names_and_condemns,31,5,OUTSIDER and OVERLAND,8,0.5,0.8
+nato_names_and_condemns,31,5,OUTSIDER and not OVERLAND,9,0.11,0.2
+nato_names_and_condemns,31,5,OUTSIDER and HARM,6,0.33,0.4
+nato_names_and_condemns,31,5,OUTSIDER and not HARM,11,0.27,0.6
+nato_names_and_condemns,31,5,OUTSIDER and MARITIME,6,0.0,0.0
+nato_names_and_condemns,31,5,OUTSIDER and not MARITIME,11,0.45,1.0
+nato_names_and_condemns,31,5,not OUTSIDER and ASKED,4,0.0,0.0
+nato_names_and_condemns,31,5,not OUTSIDER and not ASKED,10,0.0,0.0
+nato_names_and_condemns,31,5,not OUTSIDER and not ASKED_NATO,14,0.0,0.0
+nato_names_and_condemns,31,5,not OUTSIDER and ASKED_EU,4,0.0,0.0
+nato_names_and_condemns,31,5,not OUTSIDER and not ASKED_EU,10,0.0,0.0
+nato_names_and_condemns,31,5,not OUTSIDER and CLEAR,3,0.0,0.0
+nato_names_and_condemns,31,5,not OUTSIDER and not CLEAR,11,0.0,0.0
+nato_names_and_condemns,31,5,not OUTSIDER and CERTAIN,14,0.0,0.0
+nato_names_and_condemns,31,5,not OUTSIDER and OVERLAND,3,0.0,0.0
+nato_names_and_condemns,31,5,not OUTSIDER and not OVERLAND,11,0.0,0.0
+nato_names_and_condemns,31,5,not OUTSIDER and not HARM,14,0.0,0.0
+nato_names_and_condemns,31,5,not OUTSIDER and MARITIME,8,0.0,0.0
+nato_names_and_condemns,31,5,not OUTSIDER and not MARITIME,6,0.0,0.0
+nato_names_and_condemns,31,5,ASKED and ASKED_NATO,4,0.75,0.6
+nato_names_and_condemns,31,5,ASKED and not ASKED_NATO,5,0.0,0.0
+nato_names_and_condemns,31,5,ASKED and ASKED_EU,5,0.0,0.0
+nato_names_and_condemns,31,5,ASKED and not ASKED_EU,4,0.75,0.6
+nato_names_and_condemns,31,5,ASKED and CLEAR,4,0.75,0.6
+nato_names_and_condemns,31,5,ASKED and not CLEAR,5,0.0,0.0
+nato_names_and_condemns,31,5,ASKED and CERTAIN,7,0.43,0.6
+nato_names_and_condemns,31,5,ASKED and OVERLAND,3,0.67,0.4
+nato_names_and_condemns,31,5,ASKED and not OVERLAND,6,0.17,0.2
+nato_names_and_condemns,31,5,ASKED and HARM,4,0.5,0.4
+nato_names_and_condemns,31,5,ASKED and not HARM,5,0.2,0.2
+nato_names_and_condemns,31,5,ASKED and MARITIME,5,0.0,0.0
+nato_names_and_condemns,31,5,ASKED and not MARITIME,4,0.75,0.6
+nato_names_and_condemns,31,5,not ASKED and not ASKED_NATO,22,0.09,0.4
+nato_names_and_condemns,31,5,not ASKED and not ASKED_EU,22,0.09,0.4
+nato_names_and_condemns,31,5,not ASKED and CLEAR,10,0.2,0.4
+nato_names_and_condemns,31,5,not ASKED and not CLEAR,12,0.0,0.0
+nato_names_and_condemns,31,5,not ASKED and CERTAIN,20,0.1,0.4
+nato_names_and_condemns,31,5,not ASKED and OVERLAND,8,0.25,0.4
+nato_names_and_condemns,31,5,not ASKED and not OVERLAND,14,0.0,0.0
+nato_names_and_condemns,31,5,not ASKED and not HARM,20,0.1,0.4
+nato_names_and_condemns,31,5,not ASKED and MARITIME,9,0.0,0.0
+nato_names_and_condemns,31,5,not ASKED and not MARITIME,13,0.15,0.4
+nato_names_and_condemns,31,5,ASKED_NATO and not ASKED_EU,4,0.75,0.6
+nato_names_and_condemns,31,5,ASKED_NATO and CLEAR,3,1.0,0.6
+nato_names_and_condemns,31,5,ASKED_NATO and CERTAIN,3,1.0,0.6
+nato_names_and_condemns,31,5,ASKED_NATO and HARM,3,0.67,0.4
+nato_names_and_condemns,31,5,ASKED_NATO and not MARITIME,3,1.0,0.6
+nato_names_and_condemns,31,5,not ASKED_NATO and ASKED_EU,5,0.0,0.0
+nato_names_and_condemns,31,5,not ASKED_NATO and not ASKED_EU,22,0.09,0.4
+nato_names_and_condemns,31,5,not ASKED_NATO and CLEAR,11,0.18,0.4
+nato_names_and_condemns,31,5,not ASKED_NATO and not CLEAR,16,0.0,0.0
+nato_names_and_condemns,31,5,not ASKED_NATO and CERTAIN,24,0.08,0.4
+nato_names_and_condemns,31,5,not ASKED_NATO and not CERTAIN,3,0.0,0.0
+nato_names_and_condemns,31,5,not ASKED_NATO and OVERLAND,9,0.22,0.4
+nato_names_and_condemns,31,5,not ASKED_NATO and not OVERLAND,18,0.0,0.0
+nato_names_and_condemns,31,5,not ASKED_NATO and HARM,3,0.0,0.0
+nato_names_and_condemns,31,5,not ASKED_NATO and not HARM,24,0.08,0.4
+nato_names_and_condemns,31,5,not ASKED_NATO and MARITIME,13,0.0,0.0
+nato_names_and_condemns,31,5,not ASKED_NATO and not MARITIME,14,0.14,0.4
+nato_names_and_condemns,31,5,ASKED_EU and not CLEAR,4,0.0,0.0
+nato_names_and_condemns,31,5,ASKED_EU and CERTAIN,4,0.0,0.0
+nato_names_and_condemns,31,5,ASKED_EU and not OVERLAND,4,0.0,0.0
+nato_names_and_condemns,31,5,ASKED_EU and not HARM,4,0.0,0.0
+nato_names_and_condemns,31,5,ASKED_EU and MARITIME,4,0.0,0.0
+nato_names_and_condemns,31,5,not ASKED_EU and CLEAR,13,0.38,1.0
+nato_names_and_condemns,31,5,not ASKED_EU and not CLEAR,13,0.0,0.0
+nato_names_and_condemns,31,5,not ASKED_EU and CERTAIN,23,0.22,1.0
+nato_names_and_condemns,31,5,not ASKED_EU and not CERTAIN,3,0.0,0.0
+nato_names_and_condemns,31,5,not ASKED_EU and OVERLAND,10,0.4,0.8
+nato_names_and_condemns,31,5,not ASKED_EU and not OVERLAND,16,0.06,0.2
+nato_names_and_condemns,31,5,not ASKED_EU and HARM,5,0.4,0.4
+nato_names_and_condemns,31,5,not ASKED_EU and not HARM,21,0.14,0.6
+nato_names_and_condemns,31,5,not ASKED_EU and MARITIME,10,0.0,0.0
+nato_names_and_condemns,31,5,not ASKED_EU and not MARITIME,16,0.31,1.0
+nato_names_and_condemns,31,5,CLEAR and CERTAIN,11,0.45,1.0
+nato_names_and_condemns,31,5,CLEAR and not CERTAIN,3,0.0,0.0
+nato_names_and_condemns,31,5,CLEAR and OVERLAND,11,0.36,0.8
+nato_names_and_condemns,31,5,CLEAR and not OVERLAND,3,0.33,0.2
+nato_names_and_condemns,31,5,CLEAR and HARM,5,0.4,0.4
+nato_names_and_condemns,31,5,CLEAR and not HARM,9,0.33,0.6
+nato_names_and_condemns,31,5,CLEAR and not MARITIME,13,0.38,1.0
+nato_names_and_condemns,31,5,not CLEAR and CERTAIN,16,0.0,0.0
+nato_names_and_condemns,31,5,not CLEAR and not OVERLAND,17,0.0,0.0
+nato_names_and_condemns,31,5,not CLEAR and not HARM,16,0.0,0.0
+nato_names_and_condemns,31,5,not CLEAR and MARITIME,13,0.0,0.0
+nato_names_and_condemns,31,5,not CLEAR and not MARITIME,4,0.0,0.0
+nato_names_and_condemns,31,5,CERTAIN and OVERLAND,8,0.5,0.8
+nato_names_and_condemns,31,5,CERTAIN and not OVERLAND,19,0.05,0.2
+nato_names_and_condemns,31,5,CERTAIN and HARM,3,0.67,0.4
+nato_names_and_condemns,31,5,CERTAIN and not HARM,24,0.12,0.6
+nato_names_and_condemns,31,5,CERTAIN and MARITIME,13,0.0,0.0
+nato_names_and_condemns,31,5,CERTAIN and not MARITIME,14,0.36,1.0
+nato_names_and_condemns,31,5,not CERTAIN and OVERLAND,3,0.0,0.0
+nato_names_and_condemns,31,5,not CERTAIN and HARM,3,0.0,0.0
+nato_names_and_condemns,31,5,not CERTAIN and not MARITIME,3,0.0,0.0
+nato_names_and_condemns,31,5,OVERLAND and HARM,4,0.5,0.4
+nato_names_and_condemns,31,5,OVERLAND and not HARM,7,0.29,0.4
+nato_names_and_condemns,31,5,OVERLAND and not MARITIME,11,0.36,0.8
+nato_names_and_condemns,31,5,not OVERLAND and not HARM,18,0.06,0.2
+nato_names_and_condemns,31,5,not OVERLAND and MARITIME,14,0.0,0.0
+nato_names_and_condemns,31,5,not OVERLAND and not MARITIME,6,0.17,0.2
+nato_names_and_condemns,31,5,HARM and not MARITIME,4,0.5,0.4
+nato_names_and_condemns,31,5,not HARM and MARITIME,12,0.0,0.0
+nato_names_and_condemns,31,5,not HARM and not MARITIME,13,0.23,0.6
+eu_names_and_condemns_within_7_days,22,8,OUTSIDER,12,0.5,0.75
+eu_names_and_condemns_within_7_days,22,8,not OUTSIDER,10,0.2,0.25
+eu_names_and_condemns_within_7_days,22,8,ASKED,6,0.67,0.5
+eu_names_and_condemns_within_7_days,22,8,not ASKED,16,0.25,0.5
+eu_names_and_condemns_within_7_days,22,8,ASKED_NATO,4,0.75,0.38
+eu_names_and_condemns_within_7_days,22,8,not ASKED_NATO,18,0.28,0.62
+eu_names_and_condemns_within_7_days,22,8,not ASKED_EU,20,0.35,0.88
+eu_names_and_condemns_within_7_days,22,8,CLEAR,11,0.45,0.62
+eu_names_and_condemns_within_7_days,22,8,not CLEAR,11,0.27,0.38
+eu_names_and_condemns_within_7_days,22,8,CERTAIN,20,0.35,0.88
+eu_names_and_condemns_within_7_days,22,8,OVERLAND,9,0.33,0.38
+eu_names_and_condemns_within_7_days,22,8,not OVERLAND,13,0.38,0.62
+eu_names_and_condemns_within_7_days,22,8,HARM,5,0.6,0.38
+eu_names_and_condemns_within_7_days,22,8,not HARM,17,0.29,0.62
+eu_names_and_condemns_within_7_days,22,8,MARITIME,9,0.44,0.5
+eu_names_and_condemns_within_7_days,22,8,not MARITIME,13,0.31,0.5
+eu_names_and_condemns_within_7_days,22,8,OUTSIDER and ASKED,4,0.75,0.38
+eu_names_and_condemns_within_7_days,22,8,OUTSIDER and not ASKED,8,0.38,0.38
+eu_names_and_condemns_within_7_days,22,8,OUTSIDER and ASKED_NATO,4,0.75,0.38
+eu_names_and_condemns_within_7_days,22,8,OUTSIDER and not ASKED_NATO,8,0.38,0.38
+eu_names_and_condemns_within_7_days,22,8,OUTSIDER and not ASKED_EU,12,0.5,0.75
+eu_names_and_condemns_within_7_days,22,8,OUTSIDER and CLEAR,8,0.5,0.5
+eu_names_and_condemns_within_7_days,22,8,OUTSIDER and not CLEAR,4,0.5,0.25
+eu_names_and_condemns_within_7_days,22,8,OUTSIDER and CERTAIN,10,0.5,0.62
+eu_names_and_condemns_within_7_days,22,8,OUTSIDER and OVERLAND,6,0.33,0.25
+eu_names_and_condemns_within_7_days,22,8,OUTSIDER and not OVERLAND,6,0.67,0.5
+eu_names_and_condemns_within_7_days,22,8,OUTSIDER and HARM,5,0.6,0.38
+eu_names_and_condemns_within_7_days,22,8,OUTSIDER and not HARM,7,0.43,0.38
+eu_names_and_condemns_within_7_days,22,8,OUTSIDER and MARITIME,4,0.75,0.38
+eu_names_and_condemns_within_7_days,22,8,OUTSIDER and not MARITIME,8,0.38,0.38
+eu_names_and_condemns_within_7_days,22,8,not OUTSIDER and not ASKED,8,0.12,0.12
+eu_names_and_condemns_within_7_days,22,8,not OUTSIDER and not ASKED_NATO,10,0.2,0.25
+eu_names_and_condemns_within_7_days,22,8,not OUTSIDER and not ASKED_EU,8,0.12,0.12
+eu_names_and_condemns_within_7_days,22,8,not OUTSIDER and CLEAR,3,0.33,0.12
+eu_names_and_condemns_within_7_days,22,8,not OUTSIDER and not CLEAR,7,0.14,0.12
+eu_names_and_condemns_within_7_days,22,8,not OUTSIDER and CERTAIN,10,0.2,0.25
+eu_names_and_condemns_within_7_days,22,8,not OUTSIDER and OVERLAND,3,0.33,0.12
+eu_names_and_condemns_within_7_days,22,8,not OUTSIDER and not OVERLAND,7,0.14,0.12
+eu_names_and_condemns_within_7_days,22,8,not OUTSIDER and not HARM,10,0.2,0.25
+eu_names_and_condemns_within_7_days,22,8,not OUTSIDER and MARITIME,5,0.2,0.12
+eu_names_and_condemns_within_7_days,22,8,not OUTSIDER and not MARITIME,5,0.2,0.12
+eu_names_and_condemns_within_7_days,22,8,ASKED and ASKED_NATO,4,0.75,0.38
+eu_names_and_condemns_within_7_days,22,8,ASKED and not ASKED_EU,4,0.75,0.38
+eu_names_and_condemns_within_7_days,22,8,ASKED and CLEAR,3,0.67,0.25
+eu_names_and_condemns_within_7_days,22,8,ASKED and not CLEAR,3,0.67,0.25
+eu_names_and_condemns_within_7_days,22,8,ASKED and CERTAIN,5,0.6,0.38
+eu_names_and_condemns_within_7_days,22,8,ASKED and not OVERLAND,4,0.75,0.38
+eu_names_and_condemns_within_7_days,22,8,ASKED and HARM,3,0.67,0.25
+eu_names_and_condemns_within_7_days,22,8,ASKED and not HARM,3,0.67,0.25
+eu_names_and_condemns_within_7_days,22,8,ASKED and MARITIME,3,0.67,0.25
+eu_names_and_condemns_within_7_days,22,8,ASKED and not MARITIME,3,0.67,0.25
+eu_names_and_condemns_within_7_days,22,8,not ASKED and not ASKED_NATO,16,0.25,0.5
+eu_names_and_condemns_within_7_days,22,8,not ASKED and not ASKED_EU,16,0.25,0.5
+eu_names_and_condemns_within_7_days,22,8,not ASKED and CLEAR,8,0.38,0.38
+eu_names_and_condemns_within_7_days,22,8,not ASKED and not CLEAR,8,0.12,0.12
+eu_names_and_condemns_within_7_days,22,8,not ASKED and CERTAIN,15,0.27,0.5
+eu_names_and_condemns_within_7_days,22,8,not ASKED and OVERLAND,7,0.29,0.25
+eu_names_and_condemns_within_7_days,22,8,not ASKED and not OVERLAND,9,0.22,0.25
+eu_names_and_condemns_within_7_days,22,8,not ASKED and not HARM,14,0.21,0.38
+eu_names_and_condemns_within_7_days,22,8,not ASKED and MARITIME,6,0.33,0.25
+eu_names_and_condemns_within_7_days,22,8,not ASKED and not MARITIME,10,0.2,0.25
+eu_names_and_condemns_within_7_days,22,8,ASKED_NATO and not ASKED_EU,4,0.75,0.38
+eu_names_and_condemns_within_7_days,22,8,ASKED_NATO and CLEAR,3,0.67,0.25
+eu_names_and_condemns_within_7_days,22,8,ASKED_NATO and CERTAIN,3,0.67,0.25
+eu_names_and_condemns_within_7_days,22,8,ASKED_NATO and HARM,3,0.67,0.25
+eu_names_and_condemns_within_7_days,22,8,ASKED_NATO and not MARITIME,3,0.67,0.25
+eu_names_and_condemns_within_7_days,22,8,not ASKED_NATO and not ASKED_EU,16,0.25,0.5
+eu_names_and_condemns_within_7_days,22,8,not ASKED_NATO and CLEAR,8,0.38,0.38
+eu_names_and_condemns_within_7_days,22,8,not ASKED_NATO and not CLEAR,10,0.2,0.25
+eu_names_and_condemns_within_7_days,22,8,not ASKED_NATO and CERTAIN,17,0.29,0.62
+eu_names_and_condemns_within_7_days,22,8,not ASKED_NATO and OVERLAND,7,0.29,0.25
+eu_names_and_condemns_within_7_days,22,8,not ASKED_NATO and not OVERLAND,11,0.27,0.38
+eu_names_and_condemns_within_7_days,22,8,not ASKED_NATO and not HARM,16,0.25,0.5
+eu_names_and_condemns_within_7_days,22,8,not ASKED_NATO and MARITIME,8,0.38,0.38
+eu_names_and_condemns_within_7_days,22,8,not ASKED_NATO and not MARITIME,10,0.2,0.25
+eu_names_and_condemns_within_7_days,22,8,not ASKED_EU and CLEAR,11,0.45,0.62
+eu_names_and_condemns_within_7_days,22,8,not ASKED_EU and not CLEAR,9,0.22,0.25
+eu_names_and_condemns_within_7_days,22,8,not ASKED_EU and CERTAIN,18,0.33,0.75
+eu_names_and_condemns_within_7_days,22,8,not ASKED_EU and OVERLAND,9,0.33,0.38
+eu_names_and_condemns_within_7_days,22,8,not ASKED_EU and not OVERLAND,11,0.36,0.5
+eu_names_and_condemns_within_7_days,22,8,not ASKED_EU and HARM,5,0.6,0.38
+eu_names_and_condemns_within_7_days,22,8,not ASKED_EU and not HARM,15,0.27,0.5
+eu_names_and_condemns_within_7_days,22,8,not ASKED_EU and MARITIME,7,0.43,0.38
+eu_names_and_condemns_within_7_days,22,8,not ASKED_EU and not MARITIME,13,0.31,0.5
+eu_names_and_condemns_within_7_days,22,8,CLEAR and CERTAIN,10,0.5,0.62
+eu_names_and_condemns_within_7_days,22,8,CLEAR and OVERLAND,9,0.33,0.38
+eu_names_and_condemns_within_7_days,22,8,CLEAR and HARM,4,0.5,0.25
+eu_names_and_condemns_within_7_days,22,8,CLEAR and not HARM,7,0.43,0.38
+eu_names_and_condemns_within_7_days,22,8,CLEAR and not MARITIME,10,0.4,0.5
+eu_names_and_condemns_within_7_days,22,8,not CLEAR and CERTAIN,10,0.2,0.25
+eu_names_and_condemns_within_7_days,22,8,not CLEAR and not OVERLAND,11,0.27,0.38
+eu_names_and_condemns_within_7_days,22,8,not CLEAR and not HARM,10,0.2,0.25
+eu_names_and_condemns_within_7_days,22,8,not CLEAR and MARITIME,8,0.38,0.38
+eu_names_and_condemns_within_7_days,22,8,not CLEAR and not MARITIME,3,0.0,0.0
+eu_names_and_condemns_within_7_days,22,8,CERTAIN and OVERLAND,8,0.38,0.38
+eu_names_and_condemns_within_7_days,22,8,CERTAIN and not OVERLAND,12,0.33,0.5
+eu_names_and_condemns_within_7_days,22,8,CERTAIN and HARM,3,0.67,0.25
+eu_names_and_condemns_within_7_days,22,8,CERTAIN and not HARM,17,0.29,0.62
+eu_names_and_condemns_within_7_days,22,8,CERTAIN and MARITIME,8,0.38,0.38
+eu_names_and_condemns_within_7_days,22,8,CERTAIN and not MARITIME,12,0.33,0.5
+eu_names_and_condemns_within_7_days,22,8,OVERLAND and HARM,3,0.33,0.12
+eu_names_and_condemns_within_7_days,22,8,OVERLAND and not HARM,6,0.33,0.25
+eu_names_and_condemns_within_7_days,22,8,OVERLAND and not MARITIME,9,0.33,0.38
+eu_names_and_condemns_within_7_days,22,8,not OVERLAND and not HARM,11,0.27,0.38
+eu_names_and_condemns_within_7_days,22,8,not OVERLAND and MARITIME,9,0.44,0.5
+eu_names_and_condemns_within_7_days,22,8,not OVERLAND and not MARITIME,4,0.25,0.12
+eu_names_and_condemns_within_7_days,22,8,HARM and not MARITIME,3,0.33,0.12
+eu_names_and_condemns_within_7_days,22,8,not HARM and MARITIME,7,0.29,0.25
+eu_names_and_condemns_within_7_days,22,8,not HARM and not MARITIME,10,0.3,0.38
+european_council_text,27,9,OUTSIDER,13,0.38,0.56
+european_council_text,27,9,not OUTSIDER,14,0.29,0.44
+european_council_text,27,9,ASKED,9,0.67,0.67
+european_council_text,27,9,not ASKED,18,0.17,0.33
+european_council_text,27,9,ASKED_NATO,4,0.5,0.22
+european_council_text,27,9,not ASKED_NATO,23,0.3,0.78
+european_council_text,27,9,ASKED_EU,5,0.8,0.44
+european_council_text,27,9,not ASKED_EU,22,0.23,0.56
+european_council_text,27,9,CLEAR,12,0.5,0.67
+european_council_text,27,9,not CLEAR,15,0.2,0.33
+european_council_text,27,9,CERTAIN,24,0.29,0.78
+european_council_text,27,9,not CERTAIN,3,0.67,0.22
+european_council_text,27,9,OVERLAND,10,0.5,0.56
+european_council_text,27,9,not OVERLAND,17,0.24,0.44
+european_council_text,27,9,HARM,6,0.5,0.33
+european_council_text,27,9,not HARM,21,0.29,0.67
+european_council_text,27,9,MARITIME,12,0.25,0.33
+european_council_text,27,9,not MARITIME,15,0.4,0.67
+european_council_text,27,9,OUTSIDER and ASKED,5,0.6,0.33
+european_council_text,27,9,OUTSIDER and not ASKED,8,0.25,0.22
+european_council_text,27,9,OUTSIDER and ASKED_NATO,4,0.5,0.22
+european_council_text,27,9,OUTSIDER and not ASKED_NATO,9,0.33,0.33
+european_council_text,27,9,OUTSIDER and not ASKED_EU,12,0.33,0.44
+european_council_text,27,9,OUTSIDER and CLEAR,9,0.56,0.56
+european_council_text,27,9,OUTSIDER and not CLEAR,4,0.0,0.0
+european_council_text,27,9,OUTSIDER and CERTAIN,10,0.3,0.33
+european_council_text,27,9,OUTSIDER and not CERTAIN,3,0.67,0.22
+european_council_text,27,9,OUTSIDER and OVERLAND,7,0.57,0.44
+european_council_text,27,9,OUTSIDER and not OVERLAND,6,0.17,0.11
+european_council_text,27,9,OUTSIDER and HARM,6,0.5,0.33
+european_council_text,27,9,OUTSIDER and not HARM,7,0.29,0.22
+european_council_text,27,9,OUTSIDER and MARITIME,4,0.0,0.0
+european_council_text,27,9,OUTSIDER and not MARITIME,9,0.56,0.56
+european_council_text,27,9,not OUTSIDER and ASKED,4,0.75,0.33
+european_council_text,27,9,not OUTSIDER and not ASKED,10,0.1,0.11
+european_council_text,27,9,not OUTSIDER and not ASKED_NATO,14,0.29,0.44
+european_council_text,27,9,not OUTSIDER and ASKED_EU,4,0.75,0.33
+european_council_text,27,9,not OUTSIDER and not ASKED_EU,10,0.1,0.11
+european_council_text,27,9,not OUTSIDER and CLEAR,3,0.33,0.11
+european_council_text,27,9,not OUTSIDER and not CLEAR,11,0.27,0.33
+european_council_text,27,9,not OUTSIDER and CERTAIN,14,0.29,0.44
+european_council_text,27,9,not OUTSIDER and OVERLAND,3,0.33,0.11
+european_council_text,27,9,not OUTSIDER and not OVERLAND,11,0.27,0.33
+european_council_text,27,9,not OUTSIDER and not HARM,14,0.29,0.44
+european_council_text,27,9,not OUTSIDER and MARITIME,8,0.38,0.33
+european_council_text,27,9,not OUTSIDER and not MARITIME,6,0.17,0.11
+european_council_text,27,9,ASKED and ASKED_NATO,4,0.5,0.22
+european_council_text,27,9,ASKED and not ASKED_NATO,5,0.8,0.44
+european_council_text,27,9,ASKED and ASKED_EU,5,0.8,0.44
+european_council_text,27,9,ASKED and not ASKED_EU,4,0.5,0.22
+european_council_text,27,9,ASKED and CLEAR,4,0.75,0.33
+european_council_text,27,9,ASKED and not CLEAR,5,0.6,0.33
+european_council_text,27,9,ASKED and CERTAIN,7,0.71,0.56
+european_council_text,27,9,ASKED and OVERLAND,3,0.67,0.22
+european_council_text,27,9,ASKED and not OVERLAND,6,0.67,0.44
+european_council_text,27,9,ASKED and HARM,4,0.5,0.22
+european_council_text,27,9,ASKED and not HARM,5,0.8,0.44
+european_council_text,27,9,ASKED and MARITIME,5,0.6,0.33
+european_council_text,27,9,ASKED and not MARITIME,4,0.75,0.33
+european_council_text,27,9,not ASKED and not ASKED_NATO,18,0.17,0.33
+european_council_text,27,9,not ASKED and not ASKED_EU,18,0.17,0.33
+european_council_text,27,9,not ASKED and CLEAR,8,0.38,0.33
+european_council_text,27,9,not ASKED and not CLEAR,10,0.0,0.0
+european_council_text,27,9,not ASKED and CERTAIN,17,0.12,0.22
+european_council_text,27,9,not ASKED and OVERLAND,7,0.43,0.33
+european_council_text,27,9,not ASKED and not OVERLAND,11,0.0,0.0
+european_council_text,27,9,not ASKED and not HARM,16,0.12,0.22
+european_council_text,27,9,not ASKED and MARITIME,7,0.0,0.0
+european_council_text,27,9,not ASKED and not MARITIME,11,0.27,0.33
+european_council_text,27,9,ASKED_NATO and not ASKED_EU,4,0.5,0.22
+european_council_text,27,9,ASKED_NATO and CLEAR,3,0.67,0.22
+european_council_text,27,9,ASKED_NATO and CERTAIN,3,0.67,0.22
+european_council_text,27,9,ASKED_NATO and HARM,3,0.33,0.11
+european_council_text,27,9,ASKED_NATO and not MARITIME,3,0.67,0.22
+european_council_text,27,9,not ASKED_NATO and ASKED_EU,5,0.8,0.44
+european_council_text,27,9,not ASKED_NATO and not ASKED_EU,18,0.17,0.33
+european_council_text,27,9,not ASKED_NATO and CLEAR,9,0.44,0.44
+european_council_text,27,9,not ASKED_NATO and not CLEAR,14,0.21,0.33
+european_council_text,27,9,not ASKED_NATO and CERTAIN,21,0.24,0.56
+european_council_text,27,9,not ASKED_NATO and OVERLAND,8,0.5,0.44
+european_council_text,27,9,not ASKED_NATO and not OVERLAND,15,0.2,0.33
+european_council_text,27,9,not ASKED_NATO and HARM,3,0.67,0.22
+european_council_text,27,9,not ASKED_NATO and not HARM,20,0.25,0.56
+european_council_text,27,9,not ASKED_NATO and MARITIME,11,0.27,0.33
+european_council_text,27,9,not ASKED_NATO and not MARITIME,12,0.33,0.44
+european_council_text,27,9,ASKED_EU and not CLEAR,4,0.75,0.33
+european_council_text,27,9,ASKED_EU and CERTAIN,4,0.75,0.33
+european_council_text,27,9,ASKED_EU and not OVERLAND,4,0.75,0.33
+european_council_text,27,9,ASKED_EU and not HARM,4,0.75,0.33
+european_council_text,27,9,ASKED_EU and MARITIME,4,0.75,0.33
+european_council_text,27,9,not ASKED_EU and CLEAR,11,0.45,0.56
+european_council_text,27,9,not ASKED_EU and not CLEAR,11,0.0,0.0
+european_council_text,27,9,not ASKED_EU and CERTAIN,20,0.2,0.44
+european_council_text,27,9,not ASKED_EU and OVERLAND,9,0.44,0.44
+european_council_text,27,9,not ASKED_EU and not OVERLAND,13,0.08,0.11
+european_council_text,27,9,not ASKED_EU and HARM,5,0.4,0.22
+european_council_text,27,9,not ASKED_EU and not HARM,17,0.18,0.33
+european_council_text,27,9,not ASKED_EU and MARITIME,8,0.0,0.0
+european_council_text,27,9,not ASKED_EU and not MARITIME,14,0.36,0.56
+european_council_text,27,9,CLEAR and CERTAIN,10,0.4,0.44
+european_council_text,27,9,CLEAR and OVERLAND,10,0.5,0.56
+european_council_text,27,9,CLEAR and HARM,5,0.6,0.33
+european_council_text,27,9,CLEAR and not HARM,7,0.43,0.33
+european_council_text,27,9,CLEAR and not MARITIME,11,0.55,0.67
+european_council_text,27,9,not CLEAR and CERTAIN,14,0.21,0.33
+european_council_text,27,9,not CLEAR and not OVERLAND,15,0.2,0.33
+european_council_text,27,9,not CLEAR and not HARM,14,0.21,0.33
+european_council_text,27,9,not CLEAR and MARITIME,11,0.27,0.33
+european_council_text,27,9,not CLEAR and not MARITIME,4,0.0,0.0
+european_council_text,27,9,CERTAIN and OVERLAND,8,0.38,0.33
+european_council_text,27,9,CERTAIN and not OVERLAND,16,0.25,0.44
+european_council_text,27,9,CERTAIN and HARM,3,0.33,0.11
+european_council_text,27,9,CERTAIN and not HARM,21,0.29,0.67
+european_council_text,27,9,CERTAIN and MARITIME,11,0.27,0.33
+european_council_text,27,9,CERTAIN and not MARITIME,13,0.31,0.44
+european_council_text,27,9,not CERTAIN and HARM,3,0.67,0.22
+european_council_text,27,9,OVERLAND and HARM,4,0.75,0.33
+european_council_text,27,9,OVERLAND and not HARM,6,0.33,0.22
+european_council_text,27,9,OVERLAND and not MARITIME,10,0.5,0.56
+european_council_text,27,9,not OVERLAND and not HARM,15,0.27,0.44
+european_council_text,27,9,not OVERLAND and MARITIME,12,0.25,0.33
+european_council_text,27,9,not OVERLAND and not MARITIME,5,0.2,0.11
+european_council_text,27,9,HARM and not MARITIME,4,0.75,0.33
+european_council_text,27,9,not HARM and MARITIME,10,0.3,0.33
+european_council_text,27,9,not HARM and not MARITIME,11,0.27,0.33
+collective_measure,31,5,OUTSIDER,17,0.24,0.8
+collective_measure,31,5,not OUTSIDER,14,0.07,0.2
+collective_measure,31,5,ASKED,9,0.44,0.8
+collective_measure,31,5,not ASKED,22,0.05,0.2
+collective_measure,31,5,ASKED_NATO,4,0.75,0.6
+collective_measure,31,5,not ASKED_NATO,27,0.07,0.4
+collective_measure,31,5,ASKED_EU,5,0.2,0.2
+collective_measure,31,5,not ASKED_EU,26,0.15,0.8
+collective_measure,31,5,CLEAR,14,0.21,0.6
+collective_measure,31,5,not CLEAR,17,0.12,0.4
+collective_measure,31,5,CERTAIN,27,0.11,0.6
+collective_measure,31,5,not CERTAIN,4,0.5,0.4
+collective_measure,31,5,OVERLAND,11,0.18,0.4
+collective_measure,31,5,not OVERLAND,20,0.15,0.6
+collective_measure,31,5,HARM,6,0.5,0.6
+collective_measure,31,5,not HARM,25,0.08,0.4
+collective_measure,31,5,MARITIME,14,0.14,0.4
+collective_measure,31,5,not MARITIME,17,0.18,0.6
+collective_measure,31,5,OUTSIDER and ASKED,5,0.6,0.6
+collective_measure,31,5,OUTSIDER and not ASKED,12,0.08,0.2
+collective_measure,31,5,OUTSIDER and ASKED_NATO,4,0.75,0.6
+collective_measure,31,5,OUTSIDER and not ASKED_NATO,13,0.08,0.2
+collective_measure,31,5,OUTSIDER and not ASKED_EU,16,0.25,0.8
+collective_measure,31,5,OUTSIDER and CLEAR,11,0.27,0.6
+collective_measure,31,5,OUTSIDER and not CLEAR,6,0.17,0.2
+collective_measure,31,5,OUTSIDER and CERTAIN,13,0.15,0.4
+collective_measure,31,5,OUTSIDER and not CERTAIN,4,0.5,0.4
+collective_measure,31,5,OUTSIDER and OVERLAND,8,0.25,0.4
+collective_measure,31,5,OUTSIDER and not OVERLAND,9,0.22,0.4
+collective_measure,31,5,OUTSIDER and HARM,6,0.5,0.6
+collective_measure,31,5,OUTSIDER and not HARM,11,0.09,0.2
+collective_measure,31,5,OUTSIDER and MARITIME,6,0.17,0.2
+collective_measure,31,5,OUTSIDER and not MARITIME,11,0.27,0.6
+collective_measure,31,5,not OUTSIDER and ASKED,4,0.25,0.2
+collective_measure,31,5,not OUTSIDER and not ASKED,10,0.0,0.0
+collective_measure,31,5,not OUTSIDER and not ASKED_NATO,14,0.07,0.2
+collective_measure,31,5,not OUTSIDER and ASKED_EU,4,0.25,0.2
+collective_measure,31,5,not OUTSIDER and not ASKED_EU,10,0.0,0.0
+collective_measure,31,5,not OUTSIDER and CLEAR,3,0.0,0.0
+collective_measure,31,5,not OUTSIDER and not CLEAR,11,0.09,0.2
+collective_measure,31,5,not OUTSIDER and CERTAIN,14,0.07,0.2
+collective_measure,31,5,not OUTSIDER and OVERLAND,3,0.0,0.0
+collective_measure,31,5,not OUTSIDER and not OVERLAND,11,0.09,0.2
+collective_measure,31,5,not OUTSIDER and not HARM,14,0.07,0.2
+collective_measure,31,5,not OUTSIDER and MARITIME,8,0.12,0.2
+collective_measure,31,5,not OUTSIDER and not MARITIME,6,0.0,0.0
+collective_measure,31,5,ASKED and ASKED_NATO,4,0.75,0.6
+collective_measure,31,5,ASKED and not ASKED_NATO,5,0.2,0.2
+collective_measure,31,5,ASKED and ASKED_EU,5,0.2,0.2
+collective_measure,31,5,ASKED and not ASKED_EU,4,0.75,0.6
+collective_measure,31,5,ASKED and CLEAR,4,0.5,0.4
+collective_measure,31,5,ASKED and not CLEAR,5,0.4,0.4
+collective_measure,31,5,ASKED and CERTAIN,7,0.43,0.6
+collective_measure,31,5,ASKED and OVERLAND,3,0.33,0.2
+collective_measure,31,5,ASKED and not OVERLAND,6,0.5,0.6
+collective_measure,31,5,ASKED and HARM,4,0.5,0.4
+collective_measure,31,5,ASKED and not HARM,5,0.4,0.4
+collective_measure,31,5,ASKED and MARITIME,5,0.4,0.4
+collective_measure,31,5,ASKED and not MARITIME,4,0.5,0.4
+collective_measure,31,5,not ASKED and not ASKED_NATO,22,0.05,0.2
+collective_measure,31,5,not ASKED and not ASKED_EU,22,0.05,0.2
+collective_measure,31,5,not ASKED and CLEAR,10,0.1,0.2
+collective_measure,31,5,not ASKED and not CLEAR,12,0.0,0.0
+collective_measure,31,5,not ASKED and CERTAIN,20,0.0,0.0
+collective_measure,31,5,not ASKED and OVERLAND,8,0.12,0.2
+collective_measure,31,5,not ASKED and not OVERLAND,14,0.0,0.0
+collective_measure,31,5,not ASKED and not HARM,20,0.0,0.0
+collective_measure,31,5,not ASKED and MARITIME,9,0.0,0.0
+collective_measure,31,5,not ASKED and not MARITIME,13,0.08,0.2
+collective_measure,31,5,ASKED_NATO and not ASKED_EU,4,0.75,0.6
+collective_measure,31,5,ASKED_NATO and CLEAR,3,0.67,0.4
+collective_measure,31,5,ASKED_NATO and CERTAIN,3,0.67,0.4
+collective_measure,31,5,ASKED_NATO and HARM,3,0.67,0.4
+collective_measure,31,5,ASKED_NATO and not MARITIME,3,0.67,0.4
+collective_measure,31,5,not ASKED_NATO and ASKED_EU,5,0.2,0.2
+collective_measure,31,5,not ASKED_NATO and not ASKED_EU,22,0.05,0.2
+collective_measure,31,5,not ASKED_NATO and CLEAR,11,0.09,0.2
+collective_measure,31,5,not ASKED_NATO and not CLEAR,16,0.06,0.2
+collective_measure,31,5,not ASKED_NATO and CERTAIN,24,0.04,0.2
+collective_measure,31,5,not ASKED_NATO and not CERTAIN,3,0.33,0.2
+collective_measure,31,5,not ASKED_NATO and OVERLAND,9,0.11,0.2
+collective_measure,31,5,not ASKED_NATO and not OVERLAND,18,0.06,0.2
+collective_measure,31,5,not ASKED_NATO and HARM,3,0.33,0.2
+collective_measure,31,5,not ASKED_NATO and not HARM,24,0.04,0.2
+collective_measure,31,5,not ASKED_NATO and MARITIME,13,0.08,0.2
+collective_measure,31,5,not ASKED_NATO and not MARITIME,14,0.07,0.2
+collective_measure,31,5,ASKED_EU and not CLEAR,4,0.25,0.2
+collective_measure,31,5,ASKED_EU and CERTAIN,4,0.25,0.2
+collective_measure,31,5,ASKED_EU and not OVERLAND,4,0.25,0.2
+collective_measure,31,5,ASKED_EU and not HARM,4,0.25,0.2
+collective_measure,31,5,ASKED_EU and MARITIME,4,0.25,0.2
+collective_measure,31,5,not ASKED_EU and CLEAR,13,0.23,0.6
+collective_measure,31,5,not ASKED_EU and not CLEAR,13,0.08,0.2
+collective_measure,31,5,not ASKED_EU and CERTAIN,23,0.09,0.4
+collective_measure,31,5,not ASKED_EU and not CERTAIN,3,0.67,0.4
+collective_measure,31,5,not ASKED_EU and OVERLAND,10,0.2,0.4
+collective_measure,31,5,not ASKED_EU and not OVERLAND,16,0.12,0.4
+collective_measure,31,5,not ASKED_EU and HARM,5,0.6,0.6
+collective_measure,31,5,not ASKED_EU and not HARM,21,0.05,0.2
+collective_measure,31,5,not ASKED_EU and MARITIME,10,0.1,0.2
+collective_measure,31,5,not ASKED_EU and not MARITIME,16,0.19,0.6
+collective_measure,31,5,CLEAR and CERTAIN,11,0.18,0.4
+collective_measure,31,5,CLEAR and not CERTAIN,3,0.33,0.2
+collective_measure,31,5,CLEAR and OVERLAND,11,0.18,0.4
+collective_measure,31,5,CLEAR and not OVERLAND,3,0.33,0.2
+collective_measure,31,5,CLEAR and HARM,5,0.4,0.4
+collective_measure,31,5,CLEAR and not HARM,9,0.11,0.2
+collective_measure,31,5,CLEAR and not MARITIME,13,0.23,0.6
+collective_measure,31,5,not CLEAR and CERTAIN,16,0.06,0.2
+collective_measure,31,5,not CLEAR and not OVERLAND,17,0.12,0.4
+collective_measure,31,5,not CLEAR and not HARM,16,0.06,0.2
+collective_measure,31,5,not CLEAR and MARITIME,13,0.15,0.4
+collective_measure,31,5,not CLEAR and not MARITIME,4,0.0,0.0
+collective_measure,31,5,CERTAIN and OVERLAND,8,0.12,0.2
+collective_measure,31,5,CERTAIN and not OVERLAND,19,0.11,0.4
+collective_measure,31,5,CERTAIN and HARM,3,0.33,0.2
+collective_measure,31,5,CERTAIN and not HARM,24,0.08,0.4
+collective_measure,31,5,CERTAIN and MARITIME,13,0.08,0.2
+collective_measure,31,5,CERTAIN and not MARITIME,14,0.14,0.4
+collective_measure,31,5,not CERTAIN and OVERLAND,3,0.33,0.2
+collective_measure,31,5,not CERTAIN and HARM,3,0.67,0.4
+collective_measure,31,5,not CERTAIN and not MARITIME,3,0.33,0.2
+collective_measure,31,5,OVERLAND and HARM,4,0.5,0.4
+collective_measure,31,5,OVERLAND and not HARM,7,0.0,0.0
+collective_measure,31,5,OVERLAND and not MARITIME,11,0.18,0.4
+collective_measure,31,5,not OVERLAND and not HARM,18,0.11,0.4
+collective_measure,31,5,not OVERLAND and MARITIME,14,0.14,0.4
+collective_measure,31,5,not OVERLAND and not MARITIME,6,0.17,0.2
+collective_measure,31,5,HARM and not MARITIME,4,0.5,0.4
+collective_measure,31,5,not HARM and MARITIME,12,0.08,0.2
+collective_measure,31,5,not HARM and not MARITIME,13,0.08,0.2

@@ -1,0 +1,19 @@
+﻿horizon_weeks,period,weeks,mean_weekly_violations,model,mean_abs_error,error_relative_to_last_value
+1,2018 to Jan 2023,259,105.6,last_value,60.3,1.0
+1,2018 to Jan 2023,259,105.6,mean_8_weeks,48.1,0.8
+1,2018 to Jan 2023,259,105.6,boosted_model,50.1,0.83
+1,Feb 2023 to 2024,100,2.5,last_value,2.9,1.0
+1,Feb 2023 to 2024,100,2.5,mean_8_weeks,10.3,3.54
+1,Feb 2023 to 2024,100,2.5,boosted_model,9.5,3.26
+1,2025 to 2026,99,12.1,last_value,8.4,1.0
+1,2025 to 2026,99,12.1,mean_8_weeks,6.2,0.74
+1,2025 to 2026,99,12.1,boosted_model,6.9,0.83
+4,2018 to Jan 2023,259,105.6,last_value,58.3,1.0
+4,2018 to Jan 2023,259,105.6,mean_8_weeks,51.1,0.88
+4,2018 to Jan 2023,259,105.6,boosted_model,53.4,0.92
+4,Feb 2023 to 2024,100,2.5,last_value,9.7,1.0
+4,Feb 2023 to 2024,100,2.5,mean_8_weeks,17.8,1.84
+4,Feb 2023 to 2024,100,2.5,boosted_model,21.5,2.22
+4,2025 to 2026,99,12.1,last_value,8.1,1.0
+4,2025 to 2026,99,12.1,mean_8_weeks,6.6,0.81
+4,2025 to 2026,99,12.1,boosted_model,9.8,1.21

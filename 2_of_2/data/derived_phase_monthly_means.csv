@@ -1,0 +1,5 @@
+phase,months,airspace_violations,fir_infringements,overflights,engagements,aircraft,aircraft_in_formations,armed_aircraft,uav,patrol_aircraft_atr72_cn235,sea_violations,sea_share_of_sea_plus_air
+P1 2016-01..2019-11 baseline,47,276.8,107.0,4.72,15.02,130.1,84.7,31.0,0.1,25.0,126.0,0.31
+P2 2020-01..2023-01 escalation,37,528.5,146.8,18.35,26.43,174.4,111.2,24.9,17.7,28.5,190.3,0.26
+P3 2023-02..2024-12 detente,23,8.8,17.2,0.0,0.61,13.2,2.6,0.4,3.3,4.7,173.2,0.95
+P4 2025-01..2026-10 return,22,49.2,81.8,0.14,0.73,50.4,5.7,2.6,31.6,11.6,272.4,0.85

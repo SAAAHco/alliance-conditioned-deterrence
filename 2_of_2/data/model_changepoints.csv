@@ -1,0 +1,28 @@
+﻿series,shifts_allowed,variance_explained,segment_start,segment_end,monthly_mean
+airspace violations,1,0.692,2016-01,2023-02,383.9
+airspace violations,1,0.692,2023-03,2026-10,25.5
+airspace violations,2,0.872,2016-01,2023-03,379.7
+airspace violations,2,0.872,2023-04,2024-12,0.8
+airspace violations,2,0.872,2025-01,2026-10,49.2
+airspace violations,3,0.896,2016-01,2022-02,288.7
+airspace violations,3,0.896,2022-03,2023-02,962.8
+airspace violations,3,0.896,2023-03,2024-12,1.8
+airspace violations,3,0.896,2025-01,2026-10,49.2
+FIR infringements,1,0.376,2016-01,2023-01,123.6
+FIR infringements,1,0.376,2023-02,2026-10,48.8
+FIR infringements,2,0.749,2016-01,2023-02,122.7
+FIR infringements,2,0.749,2023-03,2024-07,6.4
+FIR infringements,2,0.749,2024-08,2026-10,75.6
+FIR infringements,3,0.783,2016-01,2017-04,70.6
+FIR infringements,3,0.783,2017-05,2023-02,134.8
+FIR infringements,3,0.783,2023-03,2024-07,6.4
+FIR infringements,3,0.783,2024-08,2026-10,75.6
+"territorial-water violations, from 2017",1,0.203,2017-01,2024-06,167.7
+"territorial-water violations, from 2017",1,0.203,2024-07,2026-10,271.5
+"territorial-water violations, from 2017",2,0.277,2017-01,2021-09,186.4
+"territorial-water violations, from 2017",2,0.277,2021-10,2024-06,135.4
+"territorial-water violations, from 2017",2,0.277,2024-07,2026-10,271.5
+"territorial-water violations, from 2017",3,0.407,2017-01,2019-04,138.7
+"territorial-water violations, from 2017",3,0.407,2019-05,2021-08,235.0
+"territorial-water violations, from 2017",3,0.407,2021-09,2024-06,136.2
+"territorial-water violations, from 2017",3,0.407,2024-07,2026-10,271.5

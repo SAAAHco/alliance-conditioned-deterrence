@@ -1,0 +1,477 @@
+﻿variable,list,term_left_out,group,feature,allied_yes,allied_n,outside_yes,outside_n,difference_points,change_in_difference_points,fisher_p
+calls_it_a_violation,a legal label,violat\w*,all statements about the act,names the actor,31,35,32,37,-2.1,0.1,1.0
+calls_it_a_violation,a legal label,violat\w*,all statements about the act,calls the act a violation or condemns it,28,35,33,37,9.2,0.2,0.3378
+calls_it_a_violation,a legal label,violat\w*,EU and NATO bodies,names the actor,22,26,16,20,-4.6,-1.1,0.7126
+calls_it_a_violation,a legal label,violat\w*,EU and NATO bodies,calls the act a violation or condemns it,19,26,19,20,21.9,-1.2,0.1129
+calls_it_a_violation,a legal label,violat\w*,EU bodies,names the actor,22,24,10,10,8.3,4.1,1.0
+calls_it_a_violation,a legal label,violat\w*,EU bodies,calls the act a violation or condemns it,19,24,10,10,20.8,4.1,0.2908
+calls_it_a_violation,a legal label,violat\w*,NATO bodies,names the actor,0,2,6,10,60.0,-10.0,0.4545
+calls_it_a_violation,a legal label,violat\w*,NATO bodies,calls the act a violation or condemns it,0,2,9,10,90.0,-10.0,0.0455
+calls_it_a_violation,a legal label,breach\w*,all statements about the act,names the actor,32,35,33,37,-2.2,0.0,1.0
+calls_it_a_violation,a legal label,breach\w*,all statements about the act,calls the act a violation or condemns it,29,35,34,37,9.0,0.0,0.3012
+calls_it_a_violation,a legal label,breach\w*,EU and NATO bodies,names the actor,23,26,17,20,-3.5,0.0,1.0
+calls_it_a_violation,a legal label,breach\w*,EU and NATO bodies,calls the act a violation or condemns it,20,26,20,20,23.1,0.0,0.0287
+calls_it_a_violation,a legal label,breach\w*,EU bodies,names the actor,23,24,10,10,4.2,0.0,1.0
+calls_it_a_violation,a legal label,breach\w*,EU bodies,calls the act a violation or condemns it,20,24,10,10,16.7,0.0,0.2958
+calls_it_a_violation,a legal label,breach\w*,NATO bodies,names the actor,0,2,7,10,70.0,0.0,0.1515
+calls_it_a_violation,a legal label,breach\w*,NATO bodies,calls the act a violation or condemns it,0,2,10,10,100.0,0.0,0.0152
+calls_it_a_violation,a legal label,infring\w*,all statements about the act,names the actor,32,35,33,37,-2.2,0.0,1.0
+calls_it_a_violation,a legal label,infring\w*,all statements about the act,calls the act a violation or condemns it,29,35,34,37,9.0,0.0,0.3012
+calls_it_a_violation,a legal label,infring\w*,EU and NATO bodies,names the actor,23,26,17,20,-3.5,0.0,1.0
+calls_it_a_violation,a legal label,infring\w*,EU and NATO bodies,calls the act a violation or condemns it,20,26,20,20,23.1,0.0,0.0287
+calls_it_a_violation,a legal label,infring\w*,EU bodies,names the actor,23,24,10,10,4.2,0.0,1.0
+calls_it_a_violation,a legal label,infring\w*,EU bodies,calls the act a violation or condemns it,20,24,10,10,16.7,0.0,0.2958
+calls_it_a_violation,a legal label,infring\w*,NATO bodies,names the actor,0,2,7,10,70.0,0.0,0.1515
+calls_it_a_violation,a legal label,infring\w*,NATO bodies,calls the act a violation or condemns it,0,2,10,10,100.0,0.0,0.0152
+calls_it_a_violation,a legal label,incursions?,all statements about the act,names the actor,32,35,33,37,-2.2,0.0,1.0
+calls_it_a_violation,a legal label,incursions?,all statements about the act,calls the act a violation or condemns it,29,35,34,37,9.0,0.0,0.3012
+calls_it_a_violation,a legal label,incursions?,EU and NATO bodies,names the actor,23,26,17,20,-3.5,0.0,1.0
+calls_it_a_violation,a legal label,incursions?,EU and NATO bodies,calls the act a violation or condemns it,20,26,20,20,23.1,0.0,0.0287
+calls_it_a_violation,a legal label,incursions?,EU bodies,names the actor,23,24,10,10,4.2,0.0,1.0
+calls_it_a_violation,a legal label,incursions?,EU bodies,calls the act a violation or condemns it,20,24,10,10,16.7,0.0,0.2958
+calls_it_a_violation,a legal label,incursions?,NATO bodies,names the actor,0,2,7,10,70.0,0.0,0.1515
+calls_it_a_violation,a legal label,incursions?,NATO bodies,calls the act a violation or condemns it,0,2,10,10,100.0,0.0,0.0152
+calls_it_a_violation,a legal label,intrusions?|intrud\w*,all statements about the act,names the actor,32,35,33,37,-2.2,0.0,1.0
+calls_it_a_violation,a legal label,intrusions?|intrud\w*,all statements about the act,calls the act a violation or condemns it,29,35,34,37,9.0,0.0,0.3012
+calls_it_a_violation,a legal label,intrusions?|intrud\w*,EU and NATO bodies,names the actor,23,26,17,20,-3.5,0.0,1.0
+calls_it_a_violation,a legal label,intrusions?|intrud\w*,EU and NATO bodies,calls the act a violation or condemns it,20,26,20,20,23.1,0.0,0.0287
+calls_it_a_violation,a legal label,intrusions?|intrud\w*,EU bodies,names the actor,23,24,10,10,4.2,0.0,1.0
+calls_it_a_violation,a legal label,intrusions?|intrud\w*,EU bodies,calls the act a violation or condemns it,20,24,10,10,16.7,0.0,0.2958
+calls_it_a_violation,a legal label,intrusions?|intrud\w*,NATO bodies,names the actor,0,2,7,10,70.0,0.0,0.1515
+calls_it_a_violation,a legal label,intrusions?|intrud\w*,NATO bodies,calls the act a violation or condemns it,0,2,10,10,100.0,0.0,0.0152
+calls_it_a_violation,a legal label,illegal\w*,all statements about the act,names the actor,32,35,33,37,-2.2,0.0,1.0
+calls_it_a_violation,a legal label,illegal\w*,all statements about the act,calls the act a violation or condemns it,28,35,34,37,11.9,2.9,0.1835
+calls_it_a_violation,a legal label,illegal\w*,EU and NATO bodies,names the actor,23,26,17,20,-3.5,0.0,1.0
+calls_it_a_violation,a legal label,illegal\w*,EU and NATO bodies,calls the act a violation or condemns it,19,26,20,20,26.9,3.8,0.0137
+calls_it_a_violation,a legal label,illegal\w*,EU bodies,names the actor,23,24,10,10,4.2,0.0,1.0
+calls_it_a_violation,a legal label,illegal\w*,EU bodies,calls the act a violation or condemns it,19,24,10,10,20.8,4.1,0.2908
+calls_it_a_violation,a legal label,illegal\w*,NATO bodies,names the actor,0,2,7,10,70.0,0.0,0.1515
+calls_it_a_violation,a legal label,illegal\w*,NATO bodies,calls the act a violation or condemns it,0,2,10,10,100.0,0.0,0.0152
+calls_it_a_violation,a legal label,unlawful\w*,all statements about the act,names the actor,32,35,33,37,-2.2,0.0,1.0
+calls_it_a_violation,a legal label,unlawful\w*,all statements about the act,calls the act a violation or condemns it,29,35,34,37,9.0,0.0,0.3012
+calls_it_a_violation,a legal label,unlawful\w*,EU and NATO bodies,names the actor,23,26,17,20,-3.5,0.0,1.0
+calls_it_a_violation,a legal label,unlawful\w*,EU and NATO bodies,calls the act a violation or condemns it,20,26,20,20,23.1,0.0,0.0287
+calls_it_a_violation,a legal label,unlawful\w*,EU bodies,names the actor,23,24,10,10,4.2,0.0,1.0
+calls_it_a_violation,a legal label,unlawful\w*,EU bodies,calls the act a violation or condemns it,20,24,10,10,16.7,0.0,0.2958
+calls_it_a_violation,a legal label,unlawful\w*,NATO bodies,names the actor,0,2,7,10,70.0,0.0,0.1515
+calls_it_a_violation,a legal label,unlawful\w*,NATO bodies,calls the act a violation or condemns it,0,2,10,10,100.0,0.0,0.0152
+calls_it_a_violation,a legal label,unauthori[sz]ed,all statements about the act,names the actor,32,35,33,37,-2.2,0.0,1.0
+calls_it_a_violation,a legal label,unauthori[sz]ed,all statements about the act,calls the act a violation or condemns it,29,35,34,37,9.0,0.0,0.3012
+calls_it_a_violation,a legal label,unauthori[sz]ed,EU and NATO bodies,names the actor,23,26,17,20,-3.5,0.0,1.0
+calls_it_a_violation,a legal label,unauthori[sz]ed,EU and NATO bodies,calls the act a violation or condemns it,20,26,20,20,23.1,0.0,0.0287
+calls_it_a_violation,a legal label,unauthori[sz]ed,EU bodies,names the actor,23,24,10,10,4.2,0.0,1.0
+calls_it_a_violation,a legal label,unauthori[sz]ed,EU bodies,calls the act a violation or condemns it,20,24,10,10,16.7,0.0,0.2958
+calls_it_a_violation,a legal label,unauthori[sz]ed,NATO bodies,names the actor,0,2,7,10,70.0,0.0,0.1515
+calls_it_a_violation,a legal label,unauthori[sz]ed,NATO bodies,calls the act a violation or condemns it,0,2,10,10,100.0,0.0,0.0152
+calls_it_a_violation,a legal label,null and void,all statements about the act,names the actor,32,35,33,37,-2.2,0.0,1.0
+calls_it_a_violation,a legal label,null and void,all statements about the act,calls the act a violation or condemns it,29,35,34,37,9.0,0.0,0.3012
+calls_it_a_violation,a legal label,null and void,EU and NATO bodies,names the actor,23,26,17,20,-3.5,0.0,1.0
+calls_it_a_violation,a legal label,null and void,EU and NATO bodies,calls the act a violation or condemns it,20,26,20,20,23.1,0.0,0.0287
+calls_it_a_violation,a legal label,null and void,EU bodies,names the actor,23,24,10,10,4.2,0.0,1.0
+calls_it_a_violation,a legal label,null and void,EU bodies,calls the act a violation or condemns it,20,24,10,10,16.7,0.0,0.2958
+calls_it_a_violation,a legal label,null and void,NATO bodies,names the actor,0,2,7,10,70.0,0.0,0.1515
+calls_it_a_violation,a legal label,null and void,NATO bodies,calls the act a violation or condemns it,0,2,10,10,100.0,0.0,0.0152
+calls_it_a_violation,a legal label,"contrary to (?:[\w'-]+ ){0,4}law",all statements about the act,names the actor,32,35,33,37,-2.2,0.0,1.0
+calls_it_a_violation,a legal label,"contrary to (?:[\w'-]+ ){0,4}law",all statements about the act,calls the act a violation or condemns it,29,35,34,37,9.0,0.0,0.3012
+calls_it_a_violation,a legal label,"contrary to (?:[\w'-]+ ){0,4}law",EU and NATO bodies,names the actor,23,26,17,20,-3.5,0.0,1.0
+calls_it_a_violation,a legal label,"contrary to (?:[\w'-]+ ){0,4}law",EU and NATO bodies,calls the act a violation or condemns it,20,26,20,20,23.1,0.0,0.0287
+calls_it_a_violation,a legal label,"contrary to (?:[\w'-]+ ){0,4}law",EU bodies,names the actor,23,24,10,10,4.2,0.0,1.0
+calls_it_a_violation,a legal label,"contrary to (?:[\w'-]+ ){0,4}law",EU bodies,calls the act a violation or condemns it,20,24,10,10,16.7,0.0,0.2958
+calls_it_a_violation,a legal label,"contrary to (?:[\w'-]+ ){0,4}law",NATO bodies,names the actor,0,2,7,10,70.0,0.0,0.1515
+calls_it_a_violation,a legal label,"contrary to (?:[\w'-]+ ){0,4}law",NATO bodies,calls the act a violation or condemns it,0,2,10,10,100.0,0.0,0.0152
+calls_it_a_violation,a legal label,legally unfounded|no legal effects?|disregards? (?:of |for )?international law,all statements about the act,names the actor,32,35,33,37,-2.2,0.0,1.0
+calls_it_a_violation,a legal label,legally unfounded|no legal effects?|disregards? (?:of |for )?international law,all statements about the act,calls the act a violation or condemns it,29,35,34,37,9.0,0.0,0.3012
+calls_it_a_violation,a legal label,legally unfounded|no legal effects?|disregards? (?:of |for )?international law,EU and NATO bodies,names the actor,23,26,17,20,-3.5,0.0,1.0
+calls_it_a_violation,a legal label,legally unfounded|no legal effects?|disregards? (?:of |for )?international law,EU and NATO bodies,calls the act a violation or condemns it,20,26,20,20,23.1,0.0,0.0287
+calls_it_a_violation,a legal label,legally unfounded|no legal effects?|disregards? (?:of |for )?international law,EU bodies,names the actor,23,24,10,10,4.2,0.0,1.0
+calls_it_a_violation,a legal label,legally unfounded|no legal effects?|disregards? (?:of |for )?international law,EU bodies,calls the act a violation or condemns it,20,24,10,10,16.7,0.0,0.2958
+calls_it_a_violation,a legal label,legally unfounded|no legal effects?|disregards? (?:of |for )?international law,NATO bodies,names the actor,0,2,7,10,70.0,0.0,0.1515
+calls_it_a_violation,a legal label,legally unfounded|no legal effects?|disregards? (?:of |for )?international law,NATO bodies,calls the act a violation or condemns it,0,2,10,10,100.0,0.0,0.0152
+calls_it_a_violation,b hostile wrongdoing,attack\w*,all statements about the act,names the actor,32,35,33,37,-2.2,0.0,1.0
+calls_it_a_violation,b hostile wrongdoing,attack\w*,all statements about the act,calls the act a violation or condemns it,29,35,34,37,9.0,0.0,0.3012
+calls_it_a_violation,b hostile wrongdoing,attack\w*,EU and NATO bodies,names the actor,23,26,17,20,-3.5,0.0,1.0
+calls_it_a_violation,b hostile wrongdoing,attack\w*,EU and NATO bodies,calls the act a violation or condemns it,20,26,20,20,23.1,0.0,0.0287
+calls_it_a_violation,b hostile wrongdoing,attack\w*,EU bodies,names the actor,23,24,10,10,4.2,0.0,1.0
+calls_it_a_violation,b hostile wrongdoing,attack\w*,EU bodies,calls the act a violation or condemns it,20,24,10,10,16.7,0.0,0.2958
+calls_it_a_violation,b hostile wrongdoing,attack\w*,NATO bodies,names the actor,0,2,7,10,70.0,0.0,0.1515
+calls_it_a_violation,b hostile wrongdoing,attack\w*,NATO bodies,calls the act a violation or condemns it,0,2,10,10,100.0,0.0,0.0152
+calls_it_a_violation,b hostile wrongdoing,hybrid,all statements about the act,names the actor,32,35,33,37,-2.2,0.0,1.0
+calls_it_a_violation,b hostile wrongdoing,hybrid,all statements about the act,calls the act a violation or condemns it,29,35,32,37,3.6,-5.4,0.7503
+calls_it_a_violation,b hostile wrongdoing,hybrid,EU and NATO bodies,names the actor,23,26,17,20,-3.5,0.0,1.0
+calls_it_a_violation,b hostile wrongdoing,hybrid,EU and NATO bodies,calls the act a violation or condemns it,20,26,20,20,23.1,0.0,0.0287
+calls_it_a_violation,b hostile wrongdoing,hybrid,EU bodies,names the actor,23,24,10,10,4.2,0.0,1.0
+calls_it_a_violation,b hostile wrongdoing,hybrid,EU bodies,calls the act a violation or condemns it,20,24,10,10,16.7,0.0,0.2958
+calls_it_a_violation,b hostile wrongdoing,hybrid,NATO bodies,names the actor,0,2,7,10,70.0,0.0,0.1515
+calls_it_a_violation,b hostile wrongdoing,hybrid,NATO bodies,calls the act a violation or condemns it,0,2,10,10,100.0,0.0,0.0152
+calls_it_a_violation,b hostile wrongdoing,sabotag\w*,all statements about the act,names the actor,32,35,33,37,-2.2,0.0,1.0
+calls_it_a_violation,b hostile wrongdoing,sabotag\w*,all statements about the act,calls the act a violation or condemns it,29,35,33,37,6.3,-2.7,0.5091
+calls_it_a_violation,b hostile wrongdoing,sabotag\w*,EU and NATO bodies,names the actor,23,26,17,20,-3.5,0.0,1.0
+calls_it_a_violation,b hostile wrongdoing,sabotag\w*,EU and NATO bodies,calls the act a violation or condemns it,20,26,19,20,18.1,-5.0,0.1186
+calls_it_a_violation,b hostile wrongdoing,sabotag\w*,EU bodies,names the actor,23,24,10,10,4.2,0.0,1.0
+calls_it_a_violation,b hostile wrongdoing,sabotag\w*,EU bodies,calls the act a violation or condemns it,20,24,10,10,16.7,0.0,0.2958
+calls_it_a_violation,b hostile wrongdoing,sabotag\w*,NATO bodies,names the actor,0,2,7,10,70.0,0.0,0.1515
+calls_it_a_violation,b hostile wrongdoing,sabotag\w*,NATO bodies,calls the act a violation or condemns it,0,2,9,10,90.0,-10.0,0.0455
+calls_it_a_violation,b hostile wrongdoing,provocat\w*,all statements about the act,names the actor,32,35,33,37,-2.2,0.0,1.0
+calls_it_a_violation,b hostile wrongdoing,provocat\w*,all statements about the act,calls the act a violation or condemns it,28,35,34,37,11.9,2.9,0.1835
+calls_it_a_violation,b hostile wrongdoing,provocat\w*,EU and NATO bodies,names the actor,23,26,17,20,-3.5,0.0,1.0
+calls_it_a_violation,b hostile wrongdoing,provocat\w*,EU and NATO bodies,calls the act a violation or condemns it,19,26,20,20,26.9,3.8,0.0137
+calls_it_a_violation,b hostile wrongdoing,provocat\w*,EU bodies,names the actor,23,24,10,10,4.2,0.0,1.0
+calls_it_a_violation,b hostile wrongdoing,provocat\w*,EU bodies,calls the act a violation or condemns it,19,24,10,10,20.8,4.1,0.2908
+calls_it_a_violation,b hostile wrongdoing,provocat\w*,NATO bodies,names the actor,0,2,7,10,70.0,0.0,0.1515
+calls_it_a_violation,b hostile wrongdoing,provocat\w*,NATO bodies,calls the act a violation or condemns it,0,2,10,10,100.0,0.0,0.0152
+calls_it_a_violation,b hostile wrongdoing,aggressi\w*,all statements about the act,names the actor,32,35,33,37,-2.2,0.0,1.0
+calls_it_a_violation,b hostile wrongdoing,aggressi\w*,all statements about the act,calls the act a violation or condemns it,29,35,34,37,9.0,0.0,0.3012
+calls_it_a_violation,b hostile wrongdoing,aggressi\w*,EU and NATO bodies,names the actor,23,26,17,20,-3.5,0.0,1.0
+calls_it_a_violation,b hostile wrongdoing,aggressi\w*,EU and NATO bodies,calls the act a violation or condemns it,20,26,20,20,23.1,0.0,0.0287
+calls_it_a_violation,b hostile wrongdoing,aggressi\w*,EU bodies,names the actor,23,24,10,10,4.2,0.0,1.0
+calls_it_a_violation,b hostile wrongdoing,aggressi\w*,EU bodies,calls the act a violation or condemns it,20,24,10,10,16.7,0.0,0.2958
+calls_it_a_violation,b hostile wrongdoing,aggressi\w*,NATO bodies,names the actor,0,2,7,10,70.0,0.0,0.1515
+calls_it_a_violation,b hostile wrongdoing,aggressi\w*,NATO bodies,calls the act a violation or condemns it,0,2,10,10,100.0,0.0,0.0152
+calls_it_a_violation,b hostile wrongdoing,reckless\w*,all statements about the act,names the actor,32,35,33,37,-2.2,0.0,1.0
+calls_it_a_violation,b hostile wrongdoing,reckless\w*,all statements about the act,calls the act a violation or condemns it,29,35,34,37,9.0,0.0,0.3012
+calls_it_a_violation,b hostile wrongdoing,reckless\w*,EU and NATO bodies,names the actor,23,26,17,20,-3.5,0.0,1.0
+calls_it_a_violation,b hostile wrongdoing,reckless\w*,EU and NATO bodies,calls the act a violation or condemns it,20,26,20,20,23.1,0.0,0.0287
+calls_it_a_violation,b hostile wrongdoing,reckless\w*,EU bodies,names the actor,23,24,10,10,4.2,0.0,1.0
+calls_it_a_violation,b hostile wrongdoing,reckless\w*,EU bodies,calls the act a violation or condemns it,20,24,10,10,16.7,0.0,0.2958
+calls_it_a_violation,b hostile wrongdoing,reckless\w*,NATO bodies,names the actor,0,2,7,10,70.0,0.0,0.1515
+calls_it_a_violation,b hostile wrongdoing,reckless\w*,NATO bodies,calls the act a violation or condemns it,0,2,10,10,100.0,0.0,0.0152
+calls_it_a_violation,b hostile wrongdoing,unacceptable,all statements about the act,names the actor,32,35,33,37,-2.2,0.0,1.0
+calls_it_a_violation,b hostile wrongdoing,unacceptable,all statements about the act,calls the act a violation or condemns it,29,35,34,37,9.0,0.0,0.3012
+calls_it_a_violation,b hostile wrongdoing,unacceptable,EU and NATO bodies,names the actor,23,26,17,20,-3.5,0.0,1.0
+calls_it_a_violation,b hostile wrongdoing,unacceptable,EU and NATO bodies,calls the act a violation or condemns it,20,26,20,20,23.1,0.0,0.0287
+calls_it_a_violation,b hostile wrongdoing,unacceptable,EU bodies,names the actor,23,24,10,10,4.2,0.0,1.0
+calls_it_a_violation,b hostile wrongdoing,unacceptable,EU bodies,calls the act a violation or condemns it,20,24,10,10,16.7,0.0,0.2958
+calls_it_a_violation,b hostile wrongdoing,unacceptable,NATO bodies,names the actor,0,2,7,10,70.0,0.0,0.1515
+calls_it_a_violation,b hostile wrongdoing,unacceptable,NATO bodies,calls the act a violation or condemns it,0,2,10,10,100.0,0.0,0.0152
+calls_it_a_violation,b hostile wrongdoing,hostile acts?,all statements about the act,names the actor,32,35,33,37,-2.2,0.0,1.0
+calls_it_a_violation,b hostile wrongdoing,hostile acts?,all statements about the act,calls the act a violation or condemns it,28,35,34,37,11.9,2.9,0.1835
+calls_it_a_violation,b hostile wrongdoing,hostile acts?,EU and NATO bodies,names the actor,23,26,17,20,-3.5,0.0,1.0
+calls_it_a_violation,b hostile wrongdoing,hostile acts?,EU and NATO bodies,calls the act a violation or condemns it,19,26,20,20,26.9,3.8,0.0137
+calls_it_a_violation,b hostile wrongdoing,hostile acts?,EU bodies,names the actor,23,24,10,10,4.2,0.0,1.0
+calls_it_a_violation,b hostile wrongdoing,hostile acts?,EU bodies,calls the act a violation or condemns it,19,24,10,10,20.8,4.1,0.2908
+calls_it_a_violation,b hostile wrongdoing,hostile acts?,NATO bodies,names the actor,0,2,7,10,70.0,0.0,0.1515
+calls_it_a_violation,b hostile wrongdoing,hostile acts?,NATO bodies,calls the act a violation or condemns it,0,2,10,10,100.0,0.0,0.0152
+calls_it_a_violation,b hostile wrongdoing,escalatory|(?:serious|dangerous|deliberate|unprecedented|major|grave|significant) escalation,all statements about the act,names the actor,32,35,33,37,-2.2,0.0,1.0
+calls_it_a_violation,b hostile wrongdoing,escalatory|(?:serious|dangerous|deliberate|unprecedented|major|grave|significant) escalation,all statements about the act,calls the act a violation or condemns it,29,35,34,37,9.0,0.0,0.3012
+calls_it_a_violation,b hostile wrongdoing,escalatory|(?:serious|dangerous|deliberate|unprecedented|major|grave|significant) escalation,EU and NATO bodies,names the actor,23,26,17,20,-3.5,0.0,1.0
+calls_it_a_violation,b hostile wrongdoing,escalatory|(?:serious|dangerous|deliberate|unprecedented|major|grave|significant) escalation,EU and NATO bodies,calls the act a violation or condemns it,20,26,20,20,23.1,0.0,0.0287
+calls_it_a_violation,b hostile wrongdoing,escalatory|(?:serious|dangerous|deliberate|unprecedented|major|grave|significant) escalation,EU bodies,names the actor,23,24,10,10,4.2,0.0,1.0
+calls_it_a_violation,b hostile wrongdoing,escalatory|(?:serious|dangerous|deliberate|unprecedented|major|grave|significant) escalation,EU bodies,calls the act a violation or condemns it,20,24,10,10,16.7,0.0,0.2958
+calls_it_a_violation,b hostile wrongdoing,escalatory|(?:serious|dangerous|deliberate|unprecedented|major|grave|significant) escalation,NATO bodies,names the actor,0,2,7,10,70.0,0.0,0.1515
+calls_it_a_violation,b hostile wrongdoing,escalatory|(?:serious|dangerous|deliberate|unprecedented|major|grave|significant) escalation,NATO bodies,calls the act a violation or condemns it,0,2,10,10,100.0,0.0,0.0152
+calls_it_a_violation,c condemnation,condemn\w*,all statements about the act,names the actor,32,35,33,37,-2.2,0.0,1.0
+calls_it_a_violation,c condemnation,condemn\w*,all statements about the act,calls the act a violation or condemns it,29,35,34,37,9.0,0.0,0.3012
+calls_it_a_violation,c condemnation,condemn\w*,EU and NATO bodies,names the actor,23,26,17,20,-3.5,0.0,1.0
+calls_it_a_violation,c condemnation,condemn\w*,EU and NATO bodies,calls the act a violation or condemns it,20,26,20,20,23.1,0.0,0.0287
+calls_it_a_violation,c condemnation,condemn\w*,EU bodies,names the actor,23,24,10,10,4.2,0.0,1.0
+calls_it_a_violation,c condemnation,condemn\w*,EU bodies,calls the act a violation or condemns it,20,24,10,10,16.7,0.0,0.2958
+calls_it_a_violation,c condemnation,condemn\w*,NATO bodies,names the actor,0,2,7,10,70.0,0.0,0.1515
+calls_it_a_violation,c condemnation,condemn\w*,NATO bodies,calls the act a violation or condemns it,0,2,10,10,100.0,0.0,0.0152
+calls_it_a_violation,c condemnation,deplor\w*,all statements about the act,names the actor,32,35,33,37,-2.2,0.0,1.0
+calls_it_a_violation,c condemnation,deplor\w*,all statements about the act,calls the act a violation or condemns it,29,35,34,37,9.0,0.0,0.3012
+calls_it_a_violation,c condemnation,deplor\w*,EU and NATO bodies,names the actor,23,26,17,20,-3.5,0.0,1.0
+calls_it_a_violation,c condemnation,deplor\w*,EU and NATO bodies,calls the act a violation or condemns it,20,26,20,20,23.1,0.0,0.0287
+calls_it_a_violation,c condemnation,deplor\w*,EU bodies,names the actor,23,24,10,10,4.2,0.0,1.0
+calls_it_a_violation,c condemnation,deplor\w*,EU bodies,calls the act a violation or condemns it,20,24,10,10,16.7,0.0,0.2958
+calls_it_a_violation,c condemnation,deplor\w*,NATO bodies,names the actor,0,2,7,10,70.0,0.0,0.1515
+calls_it_a_violation,c condemnation,deplor\w*,NATO bodies,calls the act a violation or condemns it,0,2,10,10,100.0,0.0,0.0152
+calls_it_a_violation,c condemnation,denounc\w*,all statements about the act,names the actor,32,35,33,37,-2.2,0.0,1.0
+calls_it_a_violation,c condemnation,denounc\w*,all statements about the act,calls the act a violation or condemns it,29,35,34,37,9.0,0.0,0.3012
+calls_it_a_violation,c condemnation,denounc\w*,EU and NATO bodies,names the actor,23,26,17,20,-3.5,0.0,1.0
+calls_it_a_violation,c condemnation,denounc\w*,EU and NATO bodies,calls the act a violation or condemns it,20,26,20,20,23.1,0.0,0.0287
+calls_it_a_violation,c condemnation,denounc\w*,EU bodies,names the actor,23,24,10,10,4.2,0.0,1.0
+calls_it_a_violation,c condemnation,denounc\w*,EU bodies,calls the act a violation or condemns it,20,24,10,10,16.7,0.0,0.2958
+calls_it_a_violation,c condemnation,denounc\w*,NATO bodies,names the actor,0,2,7,10,70.0,0.0,0.1515
+calls_it_a_violation,c condemnation,denounc\w*,NATO bodies,calls the act a violation or condemns it,0,2,10,10,100.0,0.0,0.0152
+calls_it_a_violation,c condemnation,reject\w*,all statements about the act,names the actor,32,35,33,37,-2.2,0.0,1.0
+calls_it_a_violation,c condemnation,reject\w*,all statements about the act,calls the act a violation or condemns it,29,35,34,37,9.0,0.0,0.3012
+calls_it_a_violation,c condemnation,reject\w*,EU and NATO bodies,names the actor,23,26,17,20,-3.5,0.0,1.0
+calls_it_a_violation,c condemnation,reject\w*,EU and NATO bodies,calls the act a violation or condemns it,20,26,20,20,23.1,0.0,0.0287
+calls_it_a_violation,c condemnation,reject\w*,EU bodies,names the actor,23,24,10,10,4.2,0.0,1.0
+calls_it_a_violation,c condemnation,reject\w*,EU bodies,calls the act a violation or condemns it,20,24,10,10,16.7,0.0,0.2958
+calls_it_a_violation,c condemnation,reject\w*,NATO bodies,names the actor,0,2,7,10,70.0,0.0,0.1515
+calls_it_a_violation,c condemnation,reject\w*,NATO bodies,calls the act a violation or condemns it,0,2,10,10,100.0,0.0,0.0152
+calls_it_a_violation,c condemnation,protest(?:s|ed|ing)?,all statements about the act,names the actor,32,35,33,37,-2.2,0.0,1.0
+calls_it_a_violation,c condemnation,protest(?:s|ed|ing)?,all statements about the act,calls the act a violation or condemns it,29,35,34,37,9.0,0.0,0.3012
+calls_it_a_violation,c condemnation,protest(?:s|ed|ing)?,EU and NATO bodies,names the actor,23,26,17,20,-3.5,0.0,1.0
+calls_it_a_violation,c condemnation,protest(?:s|ed|ing)?,EU and NATO bodies,calls the act a violation or condemns it,20,26,20,20,23.1,0.0,0.0287
+calls_it_a_violation,c condemnation,protest(?:s|ed|ing)?,EU bodies,names the actor,23,24,10,10,4.2,0.0,1.0
+calls_it_a_violation,c condemnation,protest(?:s|ed|ing)?,EU bodies,calls the act a violation or condemns it,20,24,10,10,16.7,0.0,0.2958
+calls_it_a_violation,c condemnation,protest(?:s|ed|ing)?,NATO bodies,names the actor,0,2,7,10,70.0,0.0,0.1515
+calls_it_a_violation,c condemnation,protest(?:s|ed|ing)?,NATO bodies,calls the act a violation or condemns it,0,2,10,10,100.0,0.0,0.0152
+calls_it_a_violation,c condemnation,summon\w*,all statements about the act,names the actor,32,35,33,37,-2.2,0.0,1.0
+calls_it_a_violation,c condemnation,summon\w*,all statements about the act,calls the act a violation or condemns it,29,35,34,37,9.0,0.0,0.3012
+calls_it_a_violation,c condemnation,summon\w*,EU and NATO bodies,names the actor,23,26,17,20,-3.5,0.0,1.0
+calls_it_a_violation,c condemnation,summon\w*,EU and NATO bodies,calls the act a violation or condemns it,20,26,20,20,23.1,0.0,0.0287
+calls_it_a_violation,c condemnation,summon\w*,EU bodies,names the actor,23,24,10,10,4.2,0.0,1.0
+calls_it_a_violation,c condemnation,summon\w*,EU bodies,calls the act a violation or condemns it,20,24,10,10,16.7,0.0,0.2958
+calls_it_a_violation,c condemnation,summon\w*,NATO bodies,names the actor,0,2,7,10,70.0,0.0,0.1515
+calls_it_a_violation,c condemnation,summon\w*,NATO bodies,calls the act a violation or condemns it,0,2,10,10,100.0,0.0,0.0152
+calls_it_a_violation,c condemnation,d[eé]marches?,all statements about the act,names the actor,32,35,33,37,-2.2,0.0,1.0
+calls_it_a_violation,c condemnation,d[eé]marches?,all statements about the act,calls the act a violation or condemns it,29,35,34,37,9.0,0.0,0.3012
+calls_it_a_violation,c condemnation,d[eé]marches?,EU and NATO bodies,names the actor,23,26,17,20,-3.5,0.0,1.0
+calls_it_a_violation,c condemnation,d[eé]marches?,EU and NATO bodies,calls the act a violation or condemns it,20,26,20,20,23.1,0.0,0.0287
+calls_it_a_violation,c condemnation,d[eé]marches?,EU bodies,names the actor,23,24,10,10,4.2,0.0,1.0
+calls_it_a_violation,c condemnation,d[eé]marches?,EU bodies,calls the act a violation or condemns it,20,24,10,10,16.7,0.0,0.2958
+calls_it_a_violation,c condemnation,d[eé]marches?,NATO bodies,names the actor,0,2,7,10,70.0,0.0,0.1515
+calls_it_a_violation,c condemnation,d[eé]marches?,NATO bodies,calls the act a violation or condemns it,0,2,10,10,100.0,0.0,0.0152
+frame_bilateral,indicator,both (?:sides|parties|countries|allies|nations|capitals|states|governments),all statements about the act,bilateral frame,15,35,1,37,-40.2,2.8,0.0
+frame_bilateral,indicator,both (?:sides|parties|countries|allies|nations|capitals|states|governments),EU and NATO bodies,bilateral frame,13,26,1,20,-45.0,0.0,0.0011
+frame_bilateral,indicator,both (?:sides|parties|countries|allies|nations|capitals|states|governments),EU bodies,bilateral frame,11,24,0,10,-45.8,0.0,0.0135
+frame_bilateral,indicator,both (?:sides|parties|countries|allies|nations|capitals|states|governments),NATO bodies,bilateral frame,2,2,1,10,-90.0,0.0,0.0455
+frame_bilateral,indicator,the two (?:allies|sides|parties),all statements about the act,bilateral frame,16,35,1,37,-43.0,0.0,0.0
+frame_bilateral,indicator,the two (?:allies|sides|parties),EU and NATO bodies,bilateral frame,13,26,1,20,-45.0,0.0,0.0011
+frame_bilateral,indicator,the two (?:allies|sides|parties),EU bodies,bilateral frame,11,24,0,10,-45.8,0.0,0.0135
+frame_bilateral,indicator,the two (?:allies|sides|parties),NATO bodies,bilateral frame,2,2,1,10,-90.0,0.0,0.0455
+frame_bilateral,indicator,the parties,all statements about the act,bilateral frame,16,35,1,37,-43.0,0.0,0.0
+frame_bilateral,indicator,the parties,EU and NATO bodies,bilateral frame,13,26,1,20,-45.0,0.0,0.0011
+frame_bilateral,indicator,the parties,EU bodies,bilateral frame,11,24,0,10,-45.8,0.0,0.0135
+frame_bilateral,indicator,the parties,NATO bodies,bilateral frame,2,2,1,10,-90.0,0.0,0.0455
+frame_bilateral,indicator,their (?:differences|disagreements)|differences between,all statements about the act,bilateral frame,16,35,1,37,-43.0,0.0,0.0
+frame_bilateral,indicator,their (?:differences|disagreements)|differences between,EU and NATO bodies,bilateral frame,13,26,1,20,-45.0,0.0,0.0011
+frame_bilateral,indicator,their (?:differences|disagreements)|differences between,EU bodies,bilateral frame,11,24,0,10,-45.8,0.0,0.0135
+frame_bilateral,indicator,their (?:differences|disagreements)|differences between,NATO bodies,bilateral frame,2,2,1,10,-90.0,0.0,0.0455
+frame_bilateral,indicator,"(?:resolv|settl)\w* (?:[\w'-]+ ){0,3}(?:differences|disagreements?|disputes?|issues)",all statements about the act,bilateral frame,15,35,1,37,-40.2,2.8,0.0
+frame_bilateral,indicator,"(?:resolv|settl)\w* (?:[\w'-]+ ){0,3}(?:differences|disagreements?|disputes?|issues)",EU and NATO bodies,bilateral frame,12,26,1,20,-41.2,3.8,0.0026
+frame_bilateral,indicator,"(?:resolv|settl)\w* (?:[\w'-]+ ){0,3}(?:differences|disagreements?|disputes?|issues)",EU bodies,bilateral frame,10,24,0,10,-41.7,4.1,0.0169
+frame_bilateral,indicator,"(?:resolv|settl)\w* (?:[\w'-]+ ){0,3}(?:differences|disagreements?|disputes?|issues)",NATO bodies,bilateral frame,2,2,1,10,-90.0,0.0,0.0455
+frame_bilateral,indicator,"(?:differences|disagreements?|disputes?) (?:[\w'-]+,? ){0,12}(?:dialogue|discussions?|coordination|negotiat\w*|court|peaceful\w*)",all statements about the act,bilateral frame,15,35,1,37,-40.2,2.8,0.0
+frame_bilateral,indicator,"(?:differences|disagreements?|disputes?) (?:[\w'-]+,? ){0,12}(?:dialogue|discussions?|coordination|negotiat\w*|court|peaceful\w*)",EU and NATO bodies,bilateral frame,13,26,1,20,-45.0,0.0,0.0011
+frame_bilateral,indicator,"(?:differences|disagreements?|disputes?) (?:[\w'-]+,? ){0,12}(?:dialogue|discussions?|coordination|negotiat\w*|court|peaceful\w*)",EU bodies,bilateral frame,11,24,0,10,-45.8,0.0,0.0135
+frame_bilateral,indicator,"(?:differences|disagreements?|disputes?) (?:[\w'-]+,? ){0,12}(?:dialogue|discussions?|coordination|negotiat\w*|court|peaceful\w*)",NATO bodies,bilateral frame,2,2,1,10,-90.0,0.0,0.0455
+frame_bilateral,indicator,"peaceful (?:settlement|resolution) of (?:[\w'-]+ ){0,2}disputes",all statements about the act,bilateral frame,15,35,1,37,-40.2,2.8,0.0
+frame_bilateral,indicator,"peaceful (?:settlement|resolution) of (?:[\w'-]+ ){0,2}disputes",EU and NATO bodies,bilateral frame,12,26,1,20,-41.2,3.8,0.0026
+frame_bilateral,indicator,"peaceful (?:settlement|resolution) of (?:[\w'-]+ ){0,2}disputes",EU bodies,bilateral frame,10,24,0,10,-41.7,4.1,0.0169
+frame_bilateral,indicator,"peaceful (?:settlement|resolution) of (?:[\w'-]+ ){0,2}disputes",NATO bodies,bilateral frame,2,2,1,10,-90.0,0.0,0.0455
+frame_bilateral,indicator,open issues?|outstanding issues?,all statements about the act,bilateral frame,16,35,1,37,-43.0,0.0,0.0
+frame_bilateral,indicator,open issues?|outstanding issues?,EU and NATO bodies,bilateral frame,13,26,1,20,-45.0,0.0,0.0011
+frame_bilateral,indicator,open issues?|outstanding issues?,EU bodies,bilateral frame,11,24,0,10,-45.8,0.0,0.0135
+frame_bilateral,indicator,open issues?|outstanding issues?,NATO bodies,bilateral frame,2,2,1,10,-90.0,0.0,0.0455
+frame_bilateral,indicator,"through (?:[\w'-]+ ){0,2}(?:dialogue|negotiations?)|(?:dialogue|negotiations?) (?:and negotiation )?in good faith",all statements about the act,bilateral frame,15,35,1,37,-40.2,2.8,0.0
+frame_bilateral,indicator,"through (?:[\w'-]+ ){0,2}(?:dialogue|negotiations?)|(?:dialogue|negotiations?) (?:and negotiation )?in good faith",EU and NATO bodies,bilateral frame,12,26,1,20,-41.2,3.8,0.0026
+frame_bilateral,indicator,"through (?:[\w'-]+ ){0,2}(?:dialogue|negotiations?)|(?:dialogue|negotiations?) (?:and negotiation )?in good faith",EU bodies,bilateral frame,10,24,0,10,-41.7,4.1,0.0169
+frame_bilateral,indicator,"through (?:[\w'-]+ ){0,2}(?:dialogue|negotiations?)|(?:dialogue|negotiations?) (?:and negotiation )?in good faith",NATO bodies,bilateral frame,2,2,1,10,-90.0,0.0,0.0455
+frame_bilateral,indicator,dialogue with (?:ACTOR),all statements about the act,bilateral frame,14,35,1,37,-37.3,5.7,0.0001
+frame_bilateral,indicator,dialogue with (?:ACTOR),EU and NATO bodies,bilateral frame,11,26,1,20,-37.3,7.7,0.0059
+frame_bilateral,indicator,dialogue with (?:ACTOR),EU bodies,bilateral frame,9,24,0,10,-37.5,8.3,0.0337
+frame_bilateral,indicator,dialogue with (?:ACTOR),NATO bodies,bilateral frame,2,2,1,10,-90.0,0.0,0.0455
+frame_bilateral,indicator,(?:contacts|talks|dialogue|discussions) between,all statements about the act,bilateral frame,16,35,0,37,-45.7,-2.7,0.0
+frame_bilateral,indicator,(?:contacts|talks|dialogue|discussions) between,EU and NATO bodies,bilateral frame,13,26,0,20,-50.0,-5.0,0.0001
+frame_bilateral,indicator,(?:contacts|talks|dialogue|discussions) between,EU bodies,bilateral frame,11,24,0,10,-45.8,0.0,0.0135
+frame_bilateral,indicator,(?:contacts|talks|dialogue|discussions) between,NATO bodies,bilateral frame,2,2,0,10,-100.0,-10.0,0.0152
+frame_bilateral,indicator,mediat(?:e|es|ed|ing|ion|or|ors),all statements about the act,bilateral frame,16,35,1,37,-43.0,0.0,0.0
+frame_bilateral,indicator,mediat(?:e|es|ed|ing|ion|or|ors),EU and NATO bodies,bilateral frame,13,26,1,20,-45.0,0.0,0.0011
+frame_bilateral,indicator,mediat(?:e|es|ed|ing|ion|or|ors),EU bodies,bilateral frame,11,24,0,10,-45.8,0.0,0.0135
+frame_bilateral,indicator,mediat(?:e|es|ed|ing|ion|or|ors),NATO bodies,bilateral frame,2,2,1,10,-90.0,0.0,0.0455
+frame_bilateral,indicator,de-?confliction|confidence[- ]building (?:measures|talks)|exploratory talks,all statements about the act,bilateral frame,16,35,1,37,-43.0,0.0,0.0
+frame_bilateral,indicator,de-?confliction|confidence[- ]building (?:measures|talks)|exploratory talks,EU and NATO bodies,bilateral frame,13,26,1,20,-45.0,0.0,0.0011
+frame_bilateral,indicator,de-?confliction|confidence[- ]building (?:measures|talks)|exploratory talks,EU bodies,bilateral frame,11,24,0,10,-45.8,0.0,0.0135
+frame_bilateral,indicator,de-?confliction|confidence[- ]building (?:measures|talks)|exploratory talks,NATO bodies,bilateral frame,2,2,1,10,-90.0,0.0,0.0455
+frame_bilateral,indicator,international court of justice|adjudicat\w*|arbitrat\w*,all statements about the act,bilateral frame,16,35,1,37,-43.0,0.0,0.0
+frame_bilateral,indicator,international court of justice|adjudicat\w*|arbitrat\w*,EU and NATO bodies,bilateral frame,13,26,1,20,-45.0,0.0,0.0011
+frame_bilateral,indicator,international court of justice|adjudicat\w*|arbitrat\w*,EU bodies,bilateral frame,11,24,0,10,-45.8,0.0,0.0135
+frame_bilateral,indicator,international court of justice|adjudicat\w*|arbitrat\w*,NATO bodies,bilateral frame,2,2,1,10,-90.0,0.0,0.0455
+frame_law,indicator,international law,all statements about the act,legal frame,29,35,28,37,-7.2,0.0,0.5656
+frame_law,indicator,international law,EU and NATO bodies,legal frame,21,26,14,20,-10.8,0.0,0.4935
+frame_law,indicator,international law,EU bodies,legal frame,20,24,7,10,-13.3,0.0,0.3943
+frame_law,indicator,international law,NATO bodies,legal frame,1,2,7,10,20.0,0.0,1.0
+frame_law,indicator,law of the sea|unclos,all statements about the act,legal frame,29,35,27,37,-9.9,-2.7,0.3994
+frame_law,indicator,law of the sea|unclos,EU and NATO bodies,legal frame,21,26,14,20,-10.8,0.0,0.4935
+frame_law,indicator,law of the sea|unclos,EU bodies,legal frame,20,24,7,10,-13.3,0.0,0.3943
+frame_law,indicator,law of the sea|unclos,NATO bodies,legal frame,1,2,7,10,20.0,0.0,1.0
+frame_law,indicator,un charter|charter of the united nations|chicago convention|convention on international civil aviation|montreux convention|treaty of lausanne|lausanne treaty|paris (?:peace )?treat(?:y|ies)|helsinki final act,all statements about the act,legal frame,29,35,27,37,-9.9,-2.7,0.3994
+frame_law,indicator,un charter|charter of the united nations|chicago convention|convention on international civil aviation|montreux convention|treaty of lausanne|lausanne treaty|paris (?:peace )?treat(?:y|ies)|helsinki final act,EU and NATO bodies,legal frame,21,26,14,20,-10.8,0.0,0.4935
+frame_law,indicator,un charter|charter of the united nations|chicago convention|convention on international civil aviation|montreux convention|treaty of lausanne|lausanne treaty|paris (?:peace )?treat(?:y|ies)|helsinki final act,EU bodies,legal frame,20,24,7,10,-13.3,0.0,0.3943
+frame_law,indicator,un charter|charter of the united nations|chicago convention|convention on international civil aviation|montreux convention|treaty of lausanne|lausanne treaty|paris (?:peace )?treat(?:y|ies)|helsinki final act,NATO bodies,legal frame,1,2,7,10,20.0,0.0,1.0
+frame_law,indicator,sovereign\w*,all statements about the act,legal frame,27,35,28,37,-1.4,5.8,1.0
+frame_law,indicator,sovereign\w*,EU and NATO bodies,legal frame,19,26,14,20,-3.1,7.7,1.0
+frame_law,indicator,sovereign\w*,EU bodies,legal frame,18,24,7,10,-5.0,8.3,1.0
+frame_law,indicator,sovereign\w*,NATO bodies,legal frame,1,2,7,10,20.0,0.0,1.0
+frame_law,indicator,territorial integrity,all statements about the act,legal frame,29,35,28,37,-7.2,0.0,0.5656
+frame_law,indicator,territorial integrity,EU and NATO bodies,legal frame,21,26,14,20,-10.8,0.0,0.4935
+frame_law,indicator,territorial integrity,EU bodies,legal frame,20,24,7,10,-13.3,0.0,0.3943
+frame_law,indicator,territorial integrity,NATO bodies,legal frame,1,2,7,10,20.0,0.0,1.0
+frame_law,indicator,jurisdictions?,all statements about the act,legal frame,28,35,28,37,-4.3,2.9,0.7793
+frame_law,indicator,jurisdictions?,EU and NATO bodies,legal frame,20,26,14,20,-6.9,3.9,0.7379
+frame_law,indicator,jurisdictions?,EU bodies,legal frame,20,24,7,10,-13.3,0.0,0.3943
+frame_law,indicator,jurisdictions?,NATO bodies,legal frame,0,2,7,10,70.0,50.0,0.1515
+frame_law,indicator,illegal\w*|unlawful\w*|unauthori[sz]ed|null and void,all statements about the act,legal frame,29,35,28,37,-7.2,0.0,0.5656
+frame_law,indicator,illegal\w*|unlawful\w*|unauthori[sz]ed|null and void,EU and NATO bodies,legal frame,21,26,14,20,-10.8,0.0,0.4935
+frame_law,indicator,illegal\w*|unlawful\w*|unauthori[sz]ed|null and void,EU bodies,legal frame,20,24,7,10,-13.3,0.0,0.3943
+frame_law,indicator,illegal\w*|unlawful\w*|unauthori[sz]ed|null and void,NATO bodies,legal frame,1,2,7,10,20.0,0.0,1.0
+frame_law,indicator,legally unfounded|no legal effects?,all statements about the act,legal frame,29,35,28,37,-7.2,0.0,0.5656
+frame_law,indicator,legally unfounded|no legal effects?,EU and NATO bodies,legal frame,21,26,14,20,-10.8,0.0,0.4935
+frame_law,indicator,legally unfounded|no legal effects?,EU bodies,legal frame,20,24,7,10,-13.3,0.0,0.3943
+frame_law,indicator,legally unfounded|no legal effects?,NATO bodies,legal frame,1,2,7,10,20.0,0.0,1.0
+frame_law,indicator,"(?:violat\w*|breach\w*|infring\w*) (?:[\w'-]+ ){0,6}(?:airspace|air space|waters|borders?|sovereignty|rights|territor\w+)",all statements about the act,legal frame,29,35,21,37,-26.1,-18.9,0.0217
+frame_law,indicator,"(?:violat\w*|breach\w*|infring\w*) (?:[\w'-]+ ){0,6}(?:airspace|air space|waters|borders?|sovereignty|rights|territor\w+)",EU and NATO bodies,legal frame,21,26,9,20,-35.8,-25.0,0.0153
+frame_law,indicator,"(?:violat\w*|breach\w*|infring\w*) (?:[\w'-]+ ){0,6}(?:airspace|air space|waters|borders?|sovereignty|rights|territor\w+)",EU bodies,legal frame,20,24,4,10,-43.3,-30.0,0.0339
+frame_law,indicator,"(?:violat\w*|breach\w*|infring\w*) (?:[\w'-]+ ){0,6}(?:airspace|air space|waters|borders?|sovereignty|rights|territor\w+)",NATO bodies,legal frame,1,2,5,10,0.0,-20.0,1.0
+frame_law,indicator,(?:airspace|air space|border|sovereignty|territorial) (?:violations?|breach(?:es)?|infringements?),all statements about the act,legal frame,29,35,26,37,-12.6,-5.4,0.2709
+frame_law,indicator,(?:airspace|air space|border|sovereignty|territorial) (?:violations?|breach(?:es)?|infringements?),EU and NATO bodies,legal frame,21,26,14,20,-10.8,0.0,0.4935
+frame_law,indicator,(?:airspace|air space|border|sovereignty|territorial) (?:violations?|breach(?:es)?|infringements?),EU bodies,legal frame,20,24,7,10,-13.3,0.0,0.3943
+frame_law,indicator,(?:airspace|air space|border|sovereignty|territorial) (?:violations?|breach(?:es)?|infringements?),NATO bodies,legal frame,1,2,7,10,20.0,0.0,1.0
+frame_law,indicator,freedom of (?:navigation|overflight)|rules of navigation,all statements about the act,legal frame,29,35,26,37,-12.6,-5.4,0.2709
+frame_law,indicator,freedom of (?:navigation|overflight)|rules of navigation,EU and NATO bodies,legal frame,21,26,14,20,-10.8,0.0,0.4935
+frame_law,indicator,freedom of (?:navigation|overflight)|rules of navigation,EU bodies,legal frame,20,24,7,10,-13.3,0.0,0.3943
+frame_law,indicator,freedom of (?:navigation|overflight)|rules of navigation,NATO bodies,legal frame,1,2,7,10,20.0,0.0,1.0
+frame_security,danger or stability,threat\w*,all statements about the act,security frame,12,35,28,37,41.4,0.3,0.0008
+frame_security,danger or stability,threat\w*,all statements about the act,terms of collective defence,3,35,14,37,29.2,0.0,0.0049
+frame_security,danger or stability,threat\w*,EU and NATO bodies,security frame,10,26,19,20,56.5,-1.2,0.0001
+frame_security,danger or stability,threat\w*,EU and NATO bodies,terms of collective defence,3,26,11,20,43.5,0.0,0.0029
+frame_security,danger or stability,threat\w*,EU bodies,security frame,10,24,9,10,48.3,-5.9,0.0204
+frame_security,danger or stability,threat\w*,EU bodies,terms of collective defence,3,24,1,10,-2.5,0.0,1.0
+frame_security,danger or stability,threat\w*,NATO bodies,security frame,0,2,10,10,100.0,0.0,0.0152
+frame_security,danger or stability,threat\w*,NATO bodies,terms of collective defence,0,2,10,10,100.0,0.0,0.0152
+frame_security,danger or stability,danger\w*,all statements about the act,security frame,14,35,30,37,41.1,0.0,0.0006
+frame_security,danger or stability,danger\w*,all statements about the act,terms of collective defence,3,35,14,37,29.2,0.0,0.0049
+frame_security,danger or stability,danger\w*,EU and NATO bodies,security frame,11,26,20,20,57.7,0.0,0.0
+frame_security,danger or stability,danger\w*,EU and NATO bodies,terms of collective defence,3,26,11,20,43.5,0.0,0.0029
+frame_security,danger or stability,danger\w*,EU bodies,security frame,11,24,10,10,54.2,0.0,0.0049
+frame_security,danger or stability,danger\w*,EU bodies,terms of collective defence,3,24,1,10,-2.5,0.0,1.0
+frame_security,danger or stability,danger\w*,NATO bodies,security frame,0,2,10,10,100.0,0.0,0.0152
+frame_security,danger or stability,danger\w*,NATO bodies,terms of collective defence,0,2,10,10,100.0,0.0,0.0152
+frame_security,danger or stability,(?:european|europe's|euro-atlantic|regional|collective|allied|alliance|transatlantic|our|baltic|maritime|common) security,all statements about the act,security frame,14,35,30,37,41.1,0.0,0.0006
+frame_security,danger or stability,(?:european|europe's|euro-atlantic|regional|collective|allied|alliance|transatlantic|our|baltic|maritime|common) security,all statements about the act,terms of collective defence,3,35,14,37,29.2,0.0,0.0049
+frame_security,danger or stability,(?:european|europe's|euro-atlantic|regional|collective|allied|alliance|transatlantic|our|baltic|maritime|common) security,EU and NATO bodies,security frame,11,26,20,20,57.7,0.0,0.0
+frame_security,danger or stability,(?:european|europe's|euro-atlantic|regional|collective|allied|alliance|transatlantic|our|baltic|maritime|common) security,EU and NATO bodies,terms of collective defence,3,26,11,20,43.5,0.0,0.0029
+frame_security,danger or stability,(?:european|europe's|euro-atlantic|regional|collective|allied|alliance|transatlantic|our|baltic|maritime|common) security,EU bodies,security frame,11,24,10,10,54.2,0.0,0.0049
+frame_security,danger or stability,(?:european|europe's|euro-atlantic|regional|collective|allied|alliance|transatlantic|our|baltic|maritime|common) security,EU bodies,terms of collective defence,3,24,1,10,-2.5,0.0,1.0
+frame_security,danger or stability,(?:european|europe's|euro-atlantic|regional|collective|allied|alliance|transatlantic|our|baltic|maritime|common) security,NATO bodies,security frame,0,2,10,10,100.0,0.0,0.0152
+frame_security,danger or stability,(?:european|europe's|euro-atlantic|regional|collective|allied|alliance|transatlantic|our|baltic|maritime|common) security,NATO bodies,terms of collective defence,0,2,10,10,100.0,0.0,0.0152
+frame_security,danger or stability,"security (?:of|in) (?:[\w'-]+ ){0,3}(?:europe|union|alliance|nato|allies|region|baltic|mediterranean|member states)",all statements about the act,security frame,14,35,30,37,41.1,0.0,0.0006
+frame_security,danger or stability,"security (?:of|in) (?:[\w'-]+ ){0,3}(?:europe|union|alliance|nato|allies|region|baltic|mediterranean|member states)",all statements about the act,terms of collective defence,3,35,14,37,29.2,0.0,0.0049
+frame_security,danger or stability,"security (?:of|in) (?:[\w'-]+ ){0,3}(?:europe|union|alliance|nato|allies|region|baltic|mediterranean|member states)",EU and NATO bodies,security frame,11,26,20,20,57.7,0.0,0.0
+frame_security,danger or stability,"security (?:of|in) (?:[\w'-]+ ){0,3}(?:europe|union|alliance|nato|allies|region|baltic|mediterranean|member states)",EU and NATO bodies,terms of collective defence,3,26,11,20,43.5,0.0,0.0029
+frame_security,danger or stability,"security (?:of|in) (?:[\w'-]+ ){0,3}(?:europe|union|alliance|nato|allies|region|baltic|mediterranean|member states)",EU bodies,security frame,11,24,10,10,54.2,0.0,0.0049
+frame_security,danger or stability,"security (?:of|in) (?:[\w'-]+ ){0,3}(?:europe|union|alliance|nato|allies|region|baltic|mediterranean|member states)",EU bodies,terms of collective defence,3,24,1,10,-2.5,0.0,1.0
+frame_security,danger or stability,"security (?:of|in) (?:[\w'-]+ ){0,3}(?:europe|union|alliance|nato|allies|region|baltic|mediterranean|member states)",NATO bodies,security frame,0,2,10,10,100.0,0.0,0.0152
+frame_security,danger or stability,"security (?:of|in) (?:[\w'-]+ ){0,3}(?:europe|union|alliance|nato|allies|region|baltic|mediterranean|member states)",NATO bodies,terms of collective defence,0,2,10,10,100.0,0.0,0.0152
+frame_security,danger or stability,stability|stable and secure|secure environment,all statements about the act,security frame,10,35,30,37,52.5,11.4,0.0
+frame_security,danger or stability,stability|stable and secure|secure environment,all statements about the act,terms of collective defence,3,35,14,37,29.2,0.0,0.0049
+frame_security,danger or stability,stability|stable and secure|secure environment,EU and NATO bodies,security frame,7,26,20,20,73.1,15.4,0.0
+frame_security,danger or stability,stability|stable and secure|secure environment,EU and NATO bodies,terms of collective defence,3,26,11,20,43.5,0.0,0.0029
+frame_security,danger or stability,stability|stable and secure|secure environment,EU bodies,security frame,7,24,10,10,70.8,16.6,0.0003
+frame_security,danger or stability,stability|stable and secure|secure environment,EU bodies,terms of collective defence,3,24,1,10,-2.5,0.0,1.0
+frame_security,danger or stability,stability|stable and secure|secure environment,NATO bodies,security frame,0,2,10,10,100.0,0.0,0.0152
+frame_security,danger or stability,stability|stable and secure|secure environment,NATO bodies,terms of collective defence,0,2,10,10,100.0,0.0,0.0152
+frame_security,danger or stability,destabili[sz]\w*,all statements about the act,security frame,14,35,30,37,41.1,0.0,0.0006
+frame_security,danger or stability,destabili[sz]\w*,all statements about the act,terms of collective defence,3,35,14,37,29.2,0.0,0.0049
+frame_security,danger or stability,destabili[sz]\w*,EU and NATO bodies,security frame,11,26,20,20,57.7,0.0,0.0
+frame_security,danger or stability,destabili[sz]\w*,EU and NATO bodies,terms of collective defence,3,26,11,20,43.5,0.0,0.0029
+frame_security,danger or stability,destabili[sz]\w*,EU bodies,security frame,11,24,10,10,54.2,0.0,0.0049
+frame_security,danger or stability,destabili[sz]\w*,EU bodies,terms of collective defence,3,24,1,10,-2.5,0.0,1.0
+frame_security,danger or stability,destabili[sz]\w*,NATO bodies,security frame,0,2,10,10,100.0,0.0,0.0152
+frame_security,danger or stability,destabili[sz]\w*,NATO bodies,terms of collective defence,0,2,10,10,100.0,0.0,0.0152
+frame_security,danger or stability,"undermin\w* (?:[\w'-]+ ){0,5}(?:unity|cohesion|security)",all statements about the act,security frame,13,35,30,37,44.0,2.9,0.0002
+frame_security,danger or stability,"undermin\w* (?:[\w'-]+ ){0,5}(?:unity|cohesion|security)",all statements about the act,terms of collective defence,3,35,14,37,29.2,0.0,0.0049
+frame_security,danger or stability,"undermin\w* (?:[\w'-]+ ){0,5}(?:unity|cohesion|security)",EU and NATO bodies,security frame,11,26,20,20,57.7,0.0,0.0
+frame_security,danger or stability,"undermin\w* (?:[\w'-]+ ){0,5}(?:unity|cohesion|security)",EU and NATO bodies,terms of collective defence,3,26,11,20,43.5,0.0,0.0029
+frame_security,danger or stability,"undermin\w* (?:[\w'-]+ ){0,5}(?:unity|cohesion|security)",EU bodies,security frame,11,24,10,10,54.2,0.0,0.0049
+frame_security,danger or stability,"undermin\w* (?:[\w'-]+ ){0,5}(?:unity|cohesion|security)",EU bodies,terms of collective defence,3,24,1,10,-2.5,0.0,1.0
+frame_security,danger or stability,"undermin\w* (?:[\w'-]+ ){0,5}(?:unity|cohesion|security)",NATO bodies,security frame,0,2,10,10,100.0,0.0,0.0152
+frame_security,danger or stability,"undermin\w* (?:[\w'-]+ ){0,5}(?:unity|cohesion|security)",NATO bodies,terms of collective defence,0,2,10,10,100.0,0.0,0.0152
+frame_security,danger or stability,hybrid,all statements about the act,security frame,14,35,28,37,35.7,-5.4,0.0038
+frame_security,danger or stability,hybrid,all statements about the act,terms of collective defence,3,35,14,37,29.2,0.0,0.0049
+frame_security,danger or stability,hybrid,EU and NATO bodies,security frame,11,26,19,20,52.7,-5.0,0.0002
+frame_security,danger or stability,hybrid,EU and NATO bodies,terms of collective defence,3,26,11,20,43.5,0.0,0.0029
+frame_security,danger or stability,hybrid,EU bodies,security frame,11,24,9,10,44.2,-10.0,0.024
+frame_security,danger or stability,hybrid,EU bodies,terms of collective defence,3,24,1,10,-2.5,0.0,1.0
+frame_security,danger or stability,hybrid,NATO bodies,security frame,0,2,10,10,100.0,0.0,0.0152
+frame_security,danger or stability,hybrid,NATO bodies,terms of collective defence,0,2,10,10,100.0,0.0,0.0152
+frame_security,danger or stability,(?<!de-)(?<!de)escalation|escalatory,all statements about the act,security frame,14,35,30,37,41.1,0.0,0.0006
+frame_security,danger or stability,(?<!de-)(?<!de)escalation|escalatory,all statements about the act,terms of collective defence,3,35,14,37,29.2,0.0,0.0049
+frame_security,danger or stability,(?<!de-)(?<!de)escalation|escalatory,EU and NATO bodies,security frame,11,26,20,20,57.7,0.0,0.0
+frame_security,danger or stability,(?<!de-)(?<!de)escalation|escalatory,EU and NATO bodies,terms of collective defence,3,26,11,20,43.5,0.0,0.0029
+frame_security,danger or stability,(?<!de-)(?<!de)escalation|escalatory,EU bodies,security frame,11,24,10,10,54.2,0.0,0.0049
+frame_security,danger or stability,(?<!de-)(?<!de)escalation|escalatory,EU bodies,terms of collective defence,3,24,1,10,-2.5,0.0,1.0
+frame_security,danger or stability,(?<!de-)(?<!de)escalation|escalatory,NATO bodies,security frame,0,2,10,10,100.0,0.0,0.0152
+frame_security,danger or stability,(?<!de-)(?<!de)escalation|escalatory,NATO bodies,terms of collective defence,0,2,10,10,100.0,0.0,0.0152
+frame_security,danger or stability,(?:europe's|european|union's) (?:airspace|air space|borders?|territory),all statements about the act,security frame,14,35,29,37,38.4,-2.7,0.0016
+frame_security,danger or stability,(?:europe's|european|union's) (?:airspace|air space|borders?|territory),all statements about the act,terms of collective defence,3,35,14,37,29.2,0.0,0.0049
+frame_security,danger or stability,(?:europe's|european|union's) (?:airspace|air space|borders?|territory),EU and NATO bodies,security frame,11,26,19,20,52.7,-5.0,0.0002
+frame_security,danger or stability,(?:europe's|european|union's) (?:airspace|air space|borders?|territory),EU and NATO bodies,terms of collective defence,3,26,11,20,43.5,0.0,0.0029
+frame_security,danger or stability,(?:europe's|european|union's) (?:airspace|air space|borders?|territory),EU bodies,security frame,11,24,9,10,44.2,-10.0,0.024
+frame_security,danger or stability,(?:europe's|european|union's) (?:airspace|air space|borders?|territory),EU bodies,terms of collective defence,3,24,1,10,-2.5,0.0,1.0
+frame_security,danger or stability,(?:europe's|european|union's) (?:airspace|air space|borders?|territory),NATO bodies,security frame,0,2,10,10,100.0,0.0,0.0152
+frame_security,danger or stability,(?:europe's|european|union's) (?:airspace|air space|borders?|territory),NATO bodies,terms of collective defence,0,2,10,10,100.0,0.0,0.0152
+frame_security,collective defence,article (?:4|5|four|five),all statements about the act,security frame,14,35,29,37,38.4,-2.7,0.0016
+frame_security,collective defence,article (?:4|5|four|five),all statements about the act,terms of collective defence,3,35,12,37,23.8,-5.4,0.0191
+frame_security,collective defence,article (?:4|5|four|five),EU and NATO bodies,security frame,11,26,20,20,57.7,0.0,0.0
+frame_security,collective defence,article (?:4|5|four|five),EU and NATO bodies,terms of collective defence,3,26,10,20,38.5,-5.0,0.0073
+frame_security,collective defence,article (?:4|5|four|five),EU bodies,security frame,11,24,10,10,54.2,0.0,0.0049
+frame_security,collective defence,article (?:4|5|four|five),EU bodies,terms of collective defence,3,24,1,10,-2.5,0.0,1.0
+frame_security,collective defence,article (?:4|5|four|five),NATO bodies,security frame,0,2,10,10,100.0,0.0,0.0152
+frame_security,collective defence,article (?:4|5|four|five),NATO bodies,terms of collective defence,0,2,9,10,90.0,-10.0,0.0455
+frame_security,collective defence,deterr\w*,all statements about the act,security frame,14,35,30,37,41.1,0.0,0.0006
+frame_security,collective defence,deterr\w*,all statements about the act,terms of collective defence,3,35,13,37,26.5,-2.7,0.0098
+frame_security,collective defence,deterr\w*,EU and NATO bodies,security frame,11,26,20,20,57.7,0.0,0.0
+frame_security,collective defence,deterr\w*,EU and NATO bodies,terms of collective defence,3,26,11,20,43.5,0.0,0.0029
+frame_security,collective defence,deterr\w*,EU bodies,security frame,11,24,10,10,54.2,0.0,0.0049
+frame_security,collective defence,deterr\w*,EU bodies,terms of collective defence,3,24,1,10,-2.5,0.0,1.0
+frame_security,collective defence,deterr\w*,NATO bodies,security frame,0,2,10,10,100.0,0.0,0.0152
+frame_security,collective defence,deterr\w*,NATO bodies,terms of collective defence,0,2,10,10,100.0,0.0,0.0152
+frame_security,collective defence,collective defen[cs]e,all statements about the act,security frame,14,35,30,37,41.1,0.0,0.0006
+frame_security,collective defence,collective defen[cs]e,all statements about the act,terms of collective defence,3,35,14,37,29.2,0.0,0.0049
+frame_security,collective defence,collective defen[cs]e,EU and NATO bodies,security frame,11,26,20,20,57.7,0.0,0.0
+frame_security,collective defence,collective defen[cs]e,EU and NATO bodies,terms of collective defence,3,26,11,20,43.5,0.0,0.0029
+frame_security,collective defence,collective defen[cs]e,EU bodies,security frame,11,24,10,10,54.2,0.0,0.0049
+frame_security,collective defence,collective defen[cs]e,EU bodies,terms of collective defence,3,24,1,10,-2.5,0.0,1.0
+frame_security,collective defence,collective defen[cs]e,NATO bodies,security frame,0,2,10,10,100.0,0.0,0.0152
+frame_security,collective defence,collective defen[cs]e,NATO bodies,terms of collective defence,0,2,10,10,100.0,0.0,0.0152
+frame_security,collective defence,"defen[cs]e of (?:[\w'-]+ ){0,4}(?:territory|allies|alliance|airspace)|defend (?:[\w'-]+ ){0,3}(?:inch|territory|allies|airspace)",all statements about the act,security frame,14,35,30,37,41.1,0.0,0.0006
+frame_security,collective defence,"defen[cs]e of (?:[\w'-]+ ){0,4}(?:territory|allies|alliance|airspace)|defend (?:[\w'-]+ ){0,3}(?:inch|territory|allies|airspace)",all statements about the act,terms of collective defence,3,35,13,37,26.5,-2.7,0.0098
+frame_security,collective defence,"defen[cs]e of (?:[\w'-]+ ){0,4}(?:territory|allies|alliance|airspace)|defend (?:[\w'-]+ ){0,3}(?:inch|territory|allies|airspace)",EU and NATO bodies,security frame,11,26,20,20,57.7,0.0,0.0
+frame_security,collective defence,"defen[cs]e of (?:[\w'-]+ ){0,4}(?:territory|allies|alliance|airspace)|defend (?:[\w'-]+ ){0,3}(?:inch|territory|allies|airspace)",EU and NATO bodies,terms of collective defence,3,26,10,20,38.5,-5.0,0.0073
+frame_security,collective defence,"defen[cs]e of (?:[\w'-]+ ){0,4}(?:territory|allies|alliance|airspace)|defend (?:[\w'-]+ ){0,3}(?:inch|territory|allies|airspace)",EU bodies,security frame,11,24,10,10,54.2,0.0,0.0049
+frame_security,collective defence,"defen[cs]e of (?:[\w'-]+ ){0,4}(?:territory|allies|alliance|airspace)|defend (?:[\w'-]+ ){0,3}(?:inch|territory|allies|airspace)",EU bodies,terms of collective defence,3,24,0,10,-12.5,-10.0,0.5388
+frame_security,collective defence,"defen[cs]e of (?:[\w'-]+ ){0,4}(?:territory|allies|alliance|airspace)|defend (?:[\w'-]+ ){0,3}(?:inch|territory|allies|airspace)",NATO bodies,security frame,0,2,10,10,100.0,0.0,0.0152
+frame_security,collective defence,"defen[cs]e of (?:[\w'-]+ ){0,4}(?:territory|allies|alliance|airspace)|defend (?:[\w'-]+ ){0,3}(?:inch|territory|allies|airspace)",NATO bodies,terms of collective defence,0,2,10,10,100.0,0.0,0.0152
+frame_security,collective defence,(?:nato|allied|alliance) (?:airspace|air space|territory|soil),all statements about the act,security frame,14,35,30,37,41.1,0.0,0.0006
+frame_security,collective defence,(?:nato|allied|alliance) (?:airspace|air space|territory|soil),all statements about the act,terms of collective defence,3,35,14,37,29.2,0.0,0.0049
+frame_security,collective defence,(?:nato|allied|alliance) (?:airspace|air space|territory|soil),EU and NATO bodies,security frame,11,26,20,20,57.7,0.0,0.0
+frame_security,collective defence,(?:nato|allied|alliance) (?:airspace|air space|territory|soil),EU and NATO bodies,terms of collective defence,3,26,11,20,43.5,0.0,0.0029
+frame_security,collective defence,(?:nato|allied|alliance) (?:airspace|air space|territory|soil),EU bodies,security frame,11,24,10,10,54.2,0.0,0.0049
+frame_security,collective defence,(?:nato|allied|alliance) (?:airspace|air space|territory|soil),EU bodies,terms of collective defence,3,24,1,10,-2.5,0.0,1.0
+frame_security,collective defence,(?:nato|allied|alliance) (?:airspace|air space|territory|soil),NATO bodies,security frame,0,2,10,10,100.0,0.0,0.0152
+frame_security,collective defence,(?:nato|allied|alliance) (?:airspace|air space|territory|soil),NATO bodies,terms of collective defence,0,2,10,10,100.0,0.0,0.0152
+frame_security,collective defence,"reinforcements?|reinforc\w* (?:[\w'-]+ ){0,6}(?:presence|posture|defen[cs]es?|flank|patrols?|vigilance|troops|forces|borders?|security|deterrence)",all statements about the act,security frame,14,35,30,37,41.1,0.0,0.0006
+frame_security,collective defence,"reinforcements?|reinforc\w* (?:[\w'-]+ ){0,6}(?:presence|posture|defen[cs]es?|flank|patrols?|vigilance|troops|forces|borders?|security|deterrence)",all statements about the act,terms of collective defence,3,35,14,37,29.2,0.0,0.0049
+frame_security,collective defence,"reinforcements?|reinforc\w* (?:[\w'-]+ ){0,6}(?:presence|posture|defen[cs]es?|flank|patrols?|vigilance|troops|forces|borders?|security|deterrence)",EU and NATO bodies,security frame,11,26,20,20,57.7,0.0,0.0
+frame_security,collective defence,"reinforcements?|reinforc\w* (?:[\w'-]+ ){0,6}(?:presence|posture|defen[cs]es?|flank|patrols?|vigilance|troops|forces|borders?|security|deterrence)",EU and NATO bodies,terms of collective defence,3,26,11,20,43.5,0.0,0.0029
+frame_security,collective defence,"reinforcements?|reinforc\w* (?:[\w'-]+ ){0,6}(?:presence|posture|defen[cs]es?|flank|patrols?|vigilance|troops|forces|borders?|security|deterrence)",EU bodies,security frame,11,24,10,10,54.2,0.0,0.0049
+frame_security,collective defence,"reinforcements?|reinforc\w* (?:[\w'-]+ ){0,6}(?:presence|posture|defen[cs]es?|flank|patrols?|vigilance|troops|forces|borders?|security|deterrence)",EU bodies,terms of collective defence,3,24,1,10,-2.5,0.0,1.0
+frame_security,collective defence,"reinforcements?|reinforc\w* (?:[\w'-]+ ){0,6}(?:presence|posture|defen[cs]es?|flank|patrols?|vigilance|troops|forces|borders?|security|deterrence)",NATO bodies,security frame,0,2,10,10,100.0,0.0,0.0152
+frame_security,collective defence,"reinforcements?|reinforc\w* (?:[\w'-]+ ){0,6}(?:presence|posture|defen[cs]es?|flank|patrols?|vigilance|troops|forces|borders?|security|deterrence)",NATO bodies,terms of collective defence,0,2,10,10,100.0,0.0,0.0152
+frame_security,collective defence,sentry|enhanced vigilance,all statements about the act,security frame,14,35,30,37,41.1,0.0,0.0006
+frame_security,collective defence,sentry|enhanced vigilance,all statements about the act,terms of collective defence,3,35,12,37,23.8,-5.4,0.0191
+frame_security,collective defence,sentry|enhanced vigilance,EU and NATO bodies,security frame,11,26,20,20,57.7,0.0,0.0
+frame_security,collective defence,sentry|enhanced vigilance,EU and NATO bodies,terms of collective defence,3,26,10,20,38.5,-5.0,0.0073
+frame_security,collective defence,sentry|enhanced vigilance,EU bodies,security frame,11,24,10,10,54.2,0.0,0.0049
+frame_security,collective defence,sentry|enhanced vigilance,EU bodies,terms of collective defence,3,24,1,10,-2.5,0.0,1.0
+frame_security,collective defence,sentry|enhanced vigilance,NATO bodies,security frame,0,2,10,10,100.0,0.0,0.0152
+frame_security,collective defence,sentry|enhanced vigilance,NATO bodies,terms of collective defence,0,2,9,10,90.0,-10.0,0.0455
+frame_security,collective defence,indivisible,all statements about the act,security frame,14,35,30,37,41.1,0.0,0.0006
+frame_security,collective defence,indivisible,all statements about the act,terms of collective defence,3,35,14,37,29.2,0.0,0.0049
+frame_security,collective defence,indivisible,EU and NATO bodies,security frame,11,26,20,20,57.7,0.0,0.0
+frame_security,collective defence,indivisible,EU and NATO bodies,terms of collective defence,3,26,11,20,43.5,0.0,0.0029
+frame_security,collective defence,indivisible,EU bodies,security frame,11,24,10,10,54.2,0.0,0.0049
+frame_security,collective defence,indivisible,EU bodies,terms of collective defence,3,24,1,10,-2.5,0.0,1.0
+frame_security,collective defence,indivisible,NATO bodies,security frame,0,2,10,10,100.0,0.0,0.0152
+frame_security,collective defence,indivisible,NATO bodies,terms of collective defence,0,2,10,10,100.0,0.0,0.0152
+frame_security,collective defence,external borders?,all statements about the act,security frame,14,35,30,37,41.1,0.0,0.0006
+frame_security,collective defence,external borders?,all statements about the act,terms of collective defence,0,35,14,37,37.8,8.6,0.0
+frame_security,collective defence,external borders?,EU and NATO bodies,security frame,11,26,20,20,57.7,0.0,0.0
+frame_security,collective defence,external borders?,EU and NATO bodies,terms of collective defence,0,26,11,20,55.0,11.5,0.0
+frame_security,collective defence,external borders?,EU bodies,security frame,11,24,10,10,54.2,0.0,0.0049
+frame_security,collective defence,external borders?,EU bodies,terms of collective defence,0,24,1,10,10.0,12.5,0.2941
+frame_security,collective defence,external borders?,NATO bodies,security frame,0,2,10,10,100.0,0.0,0.0152
+frame_security,collective defence,external borders?,NATO bodies,terms of collective defence,0,2,10,10,100.0,0.0,0.0152
+frame_security,collective defence,solidarity,all statements about the act,security frame,14,35,29,37,38.4,-2.7,0.0016
+frame_security,collective defence,solidarity,all statements about the act,terms of collective defence,3,35,13,37,26.5,-2.7,0.0098
+frame_security,collective defence,solidarity,EU and NATO bodies,security frame,11,26,19,20,52.7,-5.0,0.0002
+frame_security,collective defence,solidarity,EU and NATO bodies,terms of collective defence,3,26,10,20,38.5,-5.0,0.0073
+frame_security,collective defence,solidarity,EU bodies,security frame,11,24,10,10,54.2,0.0,0.0049
+frame_security,collective defence,solidarity,EU bodies,terms of collective defence,3,24,1,10,-2.5,0.0,1.0
+frame_security,collective defence,solidarity,NATO bodies,security frame,0,2,9,10,90.0,-10.0,0.0455
+frame_security,collective defence,solidarity,NATO bodies,terms of collective defence,0,2,9,10,90.0,-10.0,0.0455

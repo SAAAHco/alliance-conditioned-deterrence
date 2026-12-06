@@ -1,0 +1,17 @@
+Licences of this repository
+- Scripts (files ending in .py): MIT License, see LICENSE-CODE.txt.
+- Data, codebook and documentation: Creative Commons Attribution 4.0 International, see LICENSE-DATA.txt.
+
+Third-party material
+- The event set (data/events_*.csv) includes data from Pleines, H. (2026), Violations of non-combatant airspace during
+  the Russo-Ukrainian war, version 1, Zenodo, doi:10.5281/zenodo.20284154, used under the Open Data Commons Attribution
+  License (ODC-BY).
+- Official documents and published statistics of the European Union, NATO, the Hellenic National Defence General
+  Staff, the Hellenic Parliament and the Estonian Defence Forces are reproduced with acknowledgement of the source and
+  remain subject to the reuse terms of those bodies. The paragraphs in data/euco_paragraphs_turkiye_russia.csv are
+  taken from documents of the European Council (source: Council of the European Union).
+- The passages quoted in data/incidents.csv, data/responses.csv and data/response_texts.csv are taken from official
+  documents and press reports. data/response_texts.csv holds up to 1,000 characters on each side of a passage, which
+  for a short document is most or all of its text. The passages are quoted so that each record and each coded value
+  can be verified, they remain the work of their authors and publishers, and they are not covered by the licences of
+  this repository. The source of each passage is named beside it, and its address is in sources_web/manifest.csv.

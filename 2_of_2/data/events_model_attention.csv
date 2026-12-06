@@ -1,0 +1,15 @@
+﻿row,model,variable,value,low,high,note
+leave-one-out test,logistic regression,,0.68,,,area under the curve; 0.5 is chance. Brier score 0.145 against 0.144 for the base rate
+leave-one-out test,gradient boosting,,0.69,,,area under the curve; 0.5 is chance. Brier score 0.153 against 0.144 for the base rate
+coefficient,logistic regression,log_amount,1.04,0.25,1.67,"per standard deviation; range from 1,000 bootstrap resamples"
+coefficient,logistic regression,wartime,1.02,0.19,1.78,"per standard deviation; range from 1,000 bootstrap resamples"
+coefficient,logistic regression,since_2025,-0.79,-1.38,-0.3,"per standard deviation; range from 1,000 bootstrap resamples"
+coefficient,logistic regression,target_romania,-0.74,-1.24,-0.15,"per standard deviation; range from 1,000 bootstrap resamples"
+coefficient,logistic regression,damage,0.64,-0.12,1.2,"per standard deviation; range from 1,000 bootstrap resamples"
+coefficient,logistic regression,log_other_events_14_days,0.41,-0.11,1.09,"per standard deviation; range from 1,000 bootstrap resamples"
+coefficient,logistic regression,target_estonia,-0.34,-1.21,0.48,"per standard deviation; range from 1,000 bootstrap resamples"
+coefficient,logistic regression,drone,0.11,-0.69,0.76,"per standard deviation; range from 1,000 bootstrap resamples"
+coefficient,logistic regression,target_poland,-0.08,-0.77,0.47,"per standard deviation; range from 1,000 bootstrap resamples"
+coefficient,logistic regression,missile,-0.0,-0.58,0.48,"per standard deviation; range from 1,000 bootstrap resamples"
+actor,Fisher exact test,headline about the act within eight days,7 of 51 Russian crewed-aircraft events; 1 of 19 Turkish severe days,,,p = 0.433
+actor,Fisher exact test,Council statement names the target,10 of 51 Russian crewed-aircraft events; 0 of 19 Turkish severe days,,,p = 0.052

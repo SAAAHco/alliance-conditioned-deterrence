@@ -1,0 +1,5 @@
+﻿week_ending,forecast_airspace_violations,low_10pct,high_90pct,basis
+2026-11-29,41.2,9.1,146.8,boosted model trained to 2026-11-22; range from its four-week errors in 2025 to 2026
+2026-12-06,41.8,9.2,149.1,boosted model trained to 2026-11-22; range from its four-week errors in 2025 to 2026
+2026-12-13,50.1,11.2,178.1,boosted model trained to 2026-11-22; range from its four-week errors in 2025 to 2026
+2026-12-20,63.3,14.4,224.3,boosted model trained to 2026-11-22; range from its four-week errors in 2025 to 2026

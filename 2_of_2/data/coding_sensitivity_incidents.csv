@@ -1,0 +1,13 @@
+﻿setting,outcome,allied_with_outcome,allied_incidents,outside_with_outcome,outside_incidents,fisher_p,allied_incidents_with_outcome,outside_incidents_with_outcome
+the passage alone,nato_names_and_condemns,0,14,3,17,0.2323,,R01 R04 R05
+the passage alone,eu_names_and_condemns_within_7_days,0,10,5,12,0.0396,,R01 R04 R05 R11 R12
+300 characters on each side,nato_names_and_condemns,0,14,4,17,0.1075,,R01 R04 R05 R16
+300 characters on each side,eu_names_and_condemns_within_7_days,2,10,6,12,0.2043,T13 T15,R01 R04 R05 R07 R11 R12
+600 characters on each side,nato_names_and_condemns,0,14,5,17,0.0482,,R01 R04 R05 R16 R17
+600 characters on each side,eu_names_and_condemns_within_7_days,2,10,6,12,0.2043,T13 T15,R01 R04 R05 R07 R11 R12
+"1,000 characters on each side (as coded)",nato_names_and_condemns,0,14,5,17,0.0482,,R01 R04 R05 R16 R17
+"1,000 characters on each side (as coded)",eu_names_and_condemns_within_7_days,2,10,6,12,0.2043,T13 T15,R01 R04 R05 R07 R11 R12
+"1,500 characters on each side",nato_names_and_condemns,1,14,5,17,0.1848,T01,R01 R04 R05 R16 R17
+"1,500 characters on each side",eu_names_and_condemns_within_7_days,2,10,6,12,0.2043,T13 T15,R01 R04 R05 R07 R11 R12
+"2,000 characters on each side",nato_names_and_condemns,1,14,5,17,0.1848,T01,R01 R04 R05 R16 R17
+"2,000 characters on each side",eu_names_and_condemns_within_7_days,2,10,6,12,0.2043,T13 T15,R01 R04 R05 R07 R11 R12

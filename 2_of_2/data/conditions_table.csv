@@ -1,0 +1,32 @@
+﻿incident_id,actor,target,date_start,OUTSIDER,ASKED,ASKED_NATO,ASKED_EU,CLEAR,CERTAIN,OVERLAND,HARM,MARITIME,nato_council_text,nato_names_and_condemns,eu_names_and_condemns_within_7_days,european_council_text,collective_measure,days_to_first_national_statement,days_to_first_eu_statement,days_to_first_nato_statement,measure_kinds
+T01,Turkey,Greece,2022-04-27,0,0,0,0,1,1,1,0,0,0,0,0,1,0,0,44,48,
+T02,Turkey,Greece,2026-11-17,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,,,
+T03,Turkey,Greece,2026-09-18,0,0,0,0,1,1,1,0,0,0,0,0,0,0,,47,,
+T04,Turkey,Greece,2026-01-01,0,0,0,0,0,1,0,0,0,0,0,,0,0,,,,
+T06,Turkey,Greece; Cyprus,2024-07-22,0,0,0,0,0,1,0,0,1,0,0,0,0,0,,31,,
+T07,Turkey,Greece,,0,1,0,1,0,1,0,0,1,0,0,,1,0,,,,announced or requested only; de-confliction between the parties
+T08,Turkey,Cyprus,2022-01-15,0,0,0,0,0,1,0,0,1,0,0,0,0,0,88,,,
+T09,Turkey,Cyprus,2019-05,0,1,0,1,0,1,0,0,1,0,0,,1,1,,,,announced or requested only; measure withdrawn; restrictions on the actor
+T10,Greece (as alleged by Turkey),Turkey,2022-08-23,0,0,0,0,0,1,0,0,0,0,0,0,0,0,8,,,
+T11,Turkey; Libya,Greece; Cyprus,2019-11-27,0,1,0,1,0,1,0,0,1,0,0,0,1,0,,15,,
+T12,Turkey,Greece,2026-08-15,0,0,0,0,0,1,0,0,1,0,0,0,0,0,1,81,,
+T13,Libya (House of Representatives); Turkey,Greece; Cyprus,2026-10-20,0,1,0,1,0,1,0,0,1,0,0,1,0,0,1,0,,announced or requested only
+T14,Turkey,Greece,2026-01,0,0,0,0,0,1,0,0,1,0,0,,0,0,,,,
+R01,Russia,Estonia,2025-09-19,1,1,1,0,1,1,0,0,0,1,1,1,1,1,0,0,0,defensive deployment
+R02,Russia,Lithuania,2025-10-23,1,0,0,0,1,1,1,0,0,0,0,0,0,0,0,,,
+R03,Russia,Estonia,2026-03-18,1,0,0,0,1,1,0,0,0,0,0,,,0,1,,,
+R04,Russia,Poland,2025-09-10,1,1,1,0,1,1,1,1,0,1,1,1,1,1,,0,0,announced or requested only; defensive deployment
+R05,Russia,Romania,2025-09-13,1,0,0,0,1,1,1,0,0,1,1,1,1,0,1,1,10,
+R06,Unknown; Russia suspected,Denmark,2025-09-22,1,0,0,0,1,0,1,1,0,0,0,0,1,1,1,9,6,defensive deployment
+R07,Unknown; Russia-linked tanker suspected,Finland; Estonia,2024-12-25,1,1,1,0,0,0,0,1,1,0,0,1,0,1,,1,20,announced or requested only; defensive deployment
+R08,Russia,United Kingdom,2025-01-20,1,0,0,0,0,1,0,0,1,0,0,,,0,2,,,
+R09,Russia,Ireland,2022-01-24,1,0,0,0,0,1,0,0,1,0,0,0,0,0,0,,,
+R10,Russia,France (aircraft on a NATO operation),2025-01-15,1,0,0,0,0,1,0,0,0,0,0,0,0,0,2,,,
+R11,Russia,Finland; Lithuania,2024-05-21,1,0,0,0,0,1,0,0,1,0,0,1,0,0,1,3,,
+R12,Russia,Estonia,2024-05-23,1,0,0,0,1,1,0,1,1,0,0,1,0,0,,1,,
+R13,Russia,Finland; Estonia,2025-06-18,1,0,0,0,0,1,0,0,1,0,0,,,0,,,,
+R14,Belarus-based smugglers; state role unclear,Lithuania,2025-10-04,1,1,0,1,1,0,1,1,0,0,0,,1,0,,,,announced or requested only
+R15,Belarus-based smugglers; state role unclear,Poland,2026-01-28,1,0,0,0,1,0,1,0,0,0,0,,,0,1,,,
+R16,Russia,Turkey,2015-10-03,1,0,0,0,1,1,1,0,0,1,1,0,0,0,,,2,
+R17,Russia,Turkey,2015-11-24,1,1,1,0,1,1,1,1,0,0,1,0,0,0,,,0,
+T15,Turkey,Greece,2020-06-24,0,0,0,0,1,1,1,0,0,0,0,1,0,0,,0,,

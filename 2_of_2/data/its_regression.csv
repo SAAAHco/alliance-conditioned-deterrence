@@ -1,0 +1,16 @@
+﻿series,model,period,months,recorded,rate_ratio,ci_low,ci_high,p_value,months_in_model,pearson_dispersion
+airspace violations,calendar-month effects,February 2023 to December 2024,23,202,0.023,0.004,0.122,1.0873195960125953e-05,129,204.8
+airspace violations,calendar-month effects,January 2025 to October 2026,22,1082,0.126,0.058,0.275,1.964778448667314e-07,129,204.8
+airspace violations,calendar-month effects and a linear trend,February 2023 to December 2024,23,202,0.009,0.002,0.048,6.723236094221597e-08,129,113.1
+airspace violations,calendar-month effects and a linear trend,January 2025 to October 2026,22,1082,0.03,0.012,0.077,3.27831147962532e-13,129,113.1
+airspace violations,one step at the month with the lowest deviance,from March 2023,,,0.065,,,,129,
+FIR infringements,calendar-month effects,February 2023 to December 2024,23,396,0.138,0.065,0.291,2.0319422456703083e-07,129,27.3
+FIR infringements,calendar-month effects,January 2025 to October 2026,22,1799,0.66,0.432,1.009,0.05509443190807181,129,27.3
+FIR infringements,calendar-month effects and a linear trend,February 2023 to December 2024,23,396,0.081,0.039,0.169,1.9910030048952917e-11,129,20.9
+FIR infringements,calendar-month effects and a linear trend,January 2025 to October 2026,22,1799,0.307,0.191,0.492,9.343370047476875e-07,129,20.9
+FIR infringements,one step at the month with the lowest deviance,from February 2023,,,0.392,,,,129,
+territorial-water violations,calendar-month effects,February 2023 to December 2024,23,3983,0.991,0.765,1.285,0.9476517693656912,117,28.1
+territorial-water violations,calendar-month effects,January 2025 to October 2026,22,5992,1.545,1.279,1.866,6.349767075393655e-06,117,28.1
+territorial-water violations,calendar-month effects and a linear trend,February 2023 to December 2024,23,3983,0.895,0.606,1.323,0.5792201331835876,117,28.0
+territorial-water violations,calendar-month effects and a linear trend,January 2025 to October 2026,22,5992,1.328,0.833,2.118,0.23362121849677642,117,28.0
+territorial-water violations,one step at the month with the lowest deviance,from July 2024,,,1.545,,,,117,
